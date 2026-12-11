@@ -4,109 +4,71 @@
     "description": "anvynt builds custom software for businesses: websites, platforms, and digital solutions, with direct support via WhatsApp."
   },
   "nav": {
+    "skipLink": "Skip to content",
     "brand": "anvynt",
     "links": [
-      { "label": "About Us", "href": "#nosotros" },
-      { "label": "Plans", "href": "#planes" },
-      { "label": "Benefits", "href": "#beneficios" },
-      { "label": "Case Studies", "href": "#casos" }
+      { "label": "Case Studies", "href": "#casos" },
+      { "label": "About Me", "href": "#nosotros" },
+      { "label": "Data & AI", "href": "#datos-ia" },
+      { "label": "Plans", "href": "#planes" }
     ],
-    "cta": "Message Us",
+    "cta": "Message Me",
     "menuLabel": "Open menu",
     "langLabel": "Choose language",
     "langListLabel": "Available languages"
   },
   "hero": {
-    "title": "We transform your operation with",
+    "title": "I transform your operation with",
     "titleHighlight": "Software + AI",
-    "subtitle": "We build and integrate modern, secure and scalable business solutions, powered by artificial intelligence to deliver more efficiency, control and better decisions.",
+    "eyebrow": "Anival · software developer · Peru",
+    "subtitle": "I build and integrate modern, secure and scalable business solutions, powered by artificial intelligence to deliver more efficiency, control and better decisions.",
     "cta": "Request a quote",
-    "secondaryCta": "See success stories",
+    "systemsLink": "See the systems I built",
     "whatsappMessage": "Hi, I'd like to request a quote from anvynt.",
-    "checks": [
-      "Tailor-made solutions",
-      "Reliable technology",
-      "Ongoing support"
-    ],
-    "industriesLabel": "Industries we serve",
-    "industries": [
-      {
-        "icon": "gov",
-        "label": "Public Sector"
-      },
-      {
-        "icon": "building",
-        "label": "Business"
-      },
-      {
-        "icon": "health",
-        "label": "Healthcare"
-      },
-      {
-        "icon": "edu",
-        "label": "Education"
-      },
-      {
-        "icon": "users",
-        "label": "Human Resources"
-      },
-      {
-        "icon": "coins",
-        "label": "Finance"
-      },
-      {
-        "icon": "truck",
-        "label": "Logistics"
-      }
-    ],
-    "visual": {
-      "aria": "Illustration of a platform with an artificial intelligence assistant",
-      "greeting": "Hi, how can we help?",
-      "placeholder": "Ask about your processes, data or documents…",
-      "cards": [
+    "systems": {
+      "title": "Systems I built",
+      "viewCase": "View case",
+      "items": [
         {
-          "icon": "doc",
-          "label": "AI Document Management"
+          "slug": "moca",
+          "name": "MoCA",
+          "summary": "Attendance, leave and vacation management",
+          "scope": "Human Resources"
         },
         {
-          "icon": "layers",
-          "label": "Process Automation"
+          "slug": "fepma-verifica",
+          "name": "FEPMA Verifica",
+          "summary": "Data capture, validation and traceability",
+          "scope": "Data management"
         },
         {
-          "icon": "chart",
-          "label": "Predictive Analytics"
-        },
-        {
-          "icon": "chat",
-          "label": "Enterprise Assistant"
-        }
-      ],
-      "extraCards": [
-        {
-          "icon": "dashboard",
-          "label": "Business Intelligence"
-        },
-        {
-          "icon": "trend",
-          "label": "Machine Learning and Forecasting"
-        },
-        {
-          "icon": "map",
-          "label": "Geospatial Analysis"
+          "slug": "sisconv-convocatorias",
+          "name": "SISCONV",
+          "summary": "Job openings, applications and online selection",
+          "scope": "Recruitment"
         }
       ]
-    }
+    },
+    "industriesLabel": "Industries I serve",
+    "industries": [
+      "Public Sector",
+      "Healthcare",
+      "Education",
+      "Human Resources",
+      "Finance",
+      "Logistics"
+    ]
   },
   "nosotros": {
-    "eyebrow": "About Us",
+    "eyebrow": "About Me",
     "title": "anvynt: Custom software development that turns chaos into growth.",
     "titleHighlight": "chaos into growth",
-    "body": "We work with companies facing scattered processes and disconnected systems. We reorder the pieces of every problem into simple, solid, and scalable digital solutions. Beyond custom development, we add data analysis, automation, and artificial intelligence so your systems help you make decisions.",
+    "body": "I work with companies facing scattered processes and disconnected systems. I reorder the pieces of every problem into simple, solid, and scalable digital solutions. Beyond custom development, I add data analysis, automation, and artificial intelligence so your systems help you make decisions.",
     "bodyHighlight": "simple, solid, and scalable digital solutions",
     "cta": "Let's talk about your project",
     "whatsappMessage": "Hi, I'd like to talk about how anvynt can help with my project.",
-    "comoTrabajamosTitle": "How we work",
-    "comoTrabajamosIntro": "We adapt to your structure. Led by Anival, we offer flexible engagement models:",
+    "comoTrabajamosTitle": "How I work",
+    "comoTrabajamosIntro": "I adapt to your structure and offer flexible engagement models:",
     "comoTrabajamosItems": [
       {
         "title": "Individual consulting & integration",
@@ -114,7 +76,7 @@
       },
       {
         "title": "Full dedicated team",
-        "detail": "Deployment of our entire team with official corporate invoicing (Boleta/Factura)."
+        "detail": "If the project calls for it, I bring in a team and lead it, with official corporate invoicing (Boleta/Factura)."
       }
     ]
   },
@@ -142,7 +104,7 @@
   "datosIA": {
     "eyebrow": "Added value",
     "title": "Data and Artificial Intelligence",
-    "intro": "Beyond custom development, our team brings data analysis, automation and AI so your systems don't just store information, they help you make decisions.",
+    "intro": "Beyond custom development, I bring data analysis, automation and AI so your systems don't just store information, they help you make decisions.",
     "items": [
       {
         "icon": "dashboard",
@@ -180,7 +142,7 @@
         "description": "Interactive maps, territorial analysis and visualization of geographic indicators."
       }
     ],
-    "stackLabel": "Our stack",
+    "stackLabel": "My stack",
     "stack": [
       "Python",
       "SQL",
@@ -189,10 +151,10 @@
       "CSS",
       "JavaScript"
     ],
-    "stackText": "We integrate whatever tools each project needs.",
-    "cta": "Tell us about your case",
-    "modalTitle": "Tell us about your case",
-    "modalHint": "Write it in a few lines. When you send it, WhatsApp will open with your message ready to send to us.",
+    "stackText": "I integrate whatever tools each project needs.",
+    "cta": "Tell me about your case",
+    "modalTitle": "Tell me about your case",
+    "modalHint": "Write it in a few lines. When you send it, WhatsApp will open with your message ready to send to me.",
     "placeholder": "E.g.: I need a dashboard that consolidates sales across my branches…",
     "send": "Send via WhatsApp",
     "empty": "Write your case before sending.",
@@ -205,29 +167,29 @@
     "items": [
       {
         "title": "Tailored Solutions",
-        "description": "We develop personalized solutions for every client."
+        "description": "I develop personalized solutions for every client."
       },
       {
         "title": "Ongoing Support",
-        "description": "We provide permanent technical support and maintenance."
+        "description": "I provide permanent technical support and maintenance."
       },
       {
         "title": "Responsive Design",
-        "description": "Our platforms are optimized for any device."
+        "description": "The platforms I build are optimized for any device."
       }
     ]
   },
   "casos": {
-    "title": "Successfully Implemented Systems",
+    "title": "Systems I Successfully Implemented",
     "verCasoLabel": "View full case",
     "items": [
       {
         "slug": "moca",
         "client": "National Civil Defense Institute (INDECI)",
         "result": "Attendance, leave, and vacations in a single system, with monthly reports ready for deduction calculations.",
-        "description": "MoCA (Attendance Control Module) is the internal application INDECI uses, within its Integrated Human Resources System, to manage its employees' working hours. anvynt developed it to record punctuality, check-ins, check-outs, and time on site, process leave slips, licenses, and the vacation schedule, and consolidate each employee's monthly record for administrative reports and deduction calculations.",
+        "description": "MoCA (Attendance Control Module) is the internal application INDECI uses, within its Integrated Human Resources System, to manage its employees' working hours. I developed it to record punctuality, check-ins, check-outs, and time on site, process leave slips, licenses, and the vacation schedule, and consolidate each employee's monthly record for administrative reports and deduction calculations.",
         "metaTitle": "Attendance, Leave, and Vacation Control for the Public Sector | anvynt Case Study",
-        "metaDescription": "MoCA: the Attendance Control Module anvynt built for INDECI to manage attendance, leave, licenses, vacations, and monthly reports for its staff.",
+        "metaDescription": "MoCA: the Attendance Control Module I built for INDECI to manage attendance, leave, licenses, vacations, and monthly reports for its staff.",
         "industria": "Public Sector — Civil Defense",
         "resumenSolucion": "Attendance, leave, and vacation module with monthly per-employee reports.",
         "tecnologias": [
@@ -240,14 +202,14 @@
         "enfoque": {
           "objetivo": "Replace manual working-hours control with a single module that records attendance, streamlines leave and vacation requests, and delivers a reliable monthly record for every employee.",
           "acciones": [
-            "Assessed the working-hours rules, tolerances, leave types, and licenses that apply to public servants.",
-            "Designed check-in, check-out, and time-on-site tracking to measure each employee's punctuality.",
-            "Built the request and approval workflow for leave slips, licenses, and the vacation schedule.",
-            "Integrated the module with the Integrated Human Resources System and generated monthly reports."
+            "I assessed the working-hours rules, tolerances, leave types, and licenses that apply to public servants.",
+            "I designed check-in, check-out, and time-on-site tracking to measure each employee's punctuality.",
+            "I built the request and approval workflow for leave slips, licenses, and the vacation schedule.",
+            "I integrated the module with the Integrated Human Resources System and built monthly report generation."
           ]
         },
         "solucion": {
-          "texto": "anvynt developed MoCA, the module that manages INDECI employees' working hours within its Integrated Human Resources System, from daily clock-in to the monthly report.",
+          "texto": "I developed MoCA, the module that manages INDECI employees' working hours within its Integrated Human Resources System, from daily clock-in to the monthly report.",
           "capacidades": [
             {
               "titulo": "Attendance Control",
@@ -277,9 +239,9 @@
         "slug": "fepma-verifica",
         "client": "Ombudsman's Office (FEPMA)",
         "result": "100% auditable platform with smart validations and full information traceability.",
-        "description": "Data collection and consolidation processes were carried out manually, generating inconsistencies and making institutional analysis difficult. anvynt developed FEPMA Verifica, a web system that automates data capture, incorporates validation rules and dynamic forms, ensures integrity control and traceability for every record, and exports solid, consistent information ready for data analysis and the generation of statistical indicators for national management and oversight.",
+        "description": "Data collection and consolidation processes were carried out manually, generating inconsistencies and making institutional analysis difficult. I developed FEPMA Verifica, a web system that automates data capture, incorporates validation rules and dynamic forms, ensures integrity control and traceability for every record, and exports solid, consistent information ready for data analysis and the generation of statistical indicators for national management and oversight.",
         "metaTitle": "Data Automation for the Ombudsman's Office | anvynt Case Study",
-        "metaDescription": "FEPMA Verifica: the platform anvynt built to automate the capture, validation, and traceability of the Ombudsman's Office's institutional data.",
+        "metaDescription": "FEPMA Verifica: the platform I built to automate the capture, validation, and traceability of the Ombudsman's Office's institutional data.",
         "industria": "Public Sector — Ombudsman's Office",
         "resumenSolucion": "Data capture and validation platform with full traceability per record.",
         "tecnologias": [
@@ -292,14 +254,14 @@
         "enfoque": {
           "objetivo": "Replace manual, inconsistency-prone information collection with a system that captures, validates, and consolidates data automatically and traceably.",
           "acciones": [
-            "Mapped the manual data collection and consolidation processes in place.",
-            "Designed dynamic forms adapted to the institution's different record types.",
-            "Defined validation rules to guarantee the integrity of every captured record.",
-            "Built an export module ready for data analysis and statistical indicators."
+            "I mapped the manual data collection and consolidation processes in place.",
+            "I designed dynamic forms adapted to the institution's different record types.",
+            "I defined validation rules to guarantee the integrity of every captured record.",
+            "I built an export module ready for data analysis and statistical indicators."
           ]
         },
         "solucion": {
-          "texto": "anvynt developed FEPMA Verifica, a web system that automates data capture and applies smart validations to every record, delivering solid information ready for national oversight.",
+          "texto": "I developed FEPMA Verifica, a web system that automates data capture and applies smart validations to every record, delivering solid information ready for national oversight.",
           "capacidades": [
             { "titulo": "Automated Data Capture", "descripcion": "Dynamic forms that replace manual collection and reduce the margin for error." },
             { "titulo": "Smart Validation", "descripcion": "Validation and integrity rules applied at the moment of capture, not after the fact." },
@@ -320,9 +282,9 @@
         "slug": "sisconv-convocatorias",
         "client": "Armed Forces Procurement Agency",
         "result": "Full CAS recruitment cycle digitized, from position request to hiring, with a public portal for applicants.",
-        "description": "CAS staff recruitment processes —position request, publication, application, evaluation and hiring— were handled in a scattered way, with no single applicant file and no traceability of each stage. anvynt developed SISCONV, a system that digitizes the entire recruitment lifecycle, with a public portal for applicants and an institutional system for internal management, and that also adds an artificial intelligence layer as added value.",
+        "description": "CAS staff recruitment processes —position request, publication, application, evaluation and hiring— were handled in a scattered way, with no single applicant file and no traceability of each stage. I developed SISCONV, a system that digitizes the entire recruitment lifecycle, with a public portal for applicants and an institutional system for internal management, and that also adds an artificial intelligence layer as added value.",
         "metaTitle": "AI-Powered CAS Recruitment System for Defense | anvynt Case Study",
-        "metaDescription": "SISCONV: the recruitment system anvynt built for the Armed Forces Procurement Agency, with an applicant portal, selection, transparency and hiring.",
+        "metaDescription": "SISCONV: the recruitment system I built for the Armed Forces Procurement Agency, with an applicant portal, selection, transparency and hiring.",
         "industria": "Public Sector — Defense",
         "resumenSolucion": "Web system that digitizes the CAS recruitment lifecycle, with a public portal, online selection and an AI layer as added value.",
         "tecnologias": [
@@ -336,14 +298,14 @@
         "enfoque": {
           "objetivo": "Replace the scattered management of CAS recruitment with a single, transparent and traceable digital flow that supports both applicants and the institution at every stage.",
           "acciones": [
-            "Mapped the CAS recruitment cycle and the roles involved at each stage.",
-            "Designed a public portal for applicants and an institutional system for internal management.",
-            "Built the modules for position requests, recruitment calls, applications, selection, notifications and hiring.",
-            "Recorded audit and transparency logs for the relevant actions in the process."
+            "I mapped the CAS recruitment cycle and the roles involved at each stage.",
+            "I designed a public portal for applicants and an institutional system for internal management.",
+            "I built the modules for position requests, recruitment calls, applications, selection, notifications and hiring.",
+            "I implemented audit and transparency logging for the relevant actions in the process."
           ]
         },
         "solucion": {
-          "texto": "anvynt developed SISCONV, a system covering the full recruitment cycle: position request, recruitment call, application, virtual file, selection, notifications, transparency and hiring.",
+          "texto": "I developed SISCONV, a system covering the full recruitment cycle: position request, recruitment call, application, virtual file, selection, notifications, transparency and hiring.",
           "capacidades": [
             { "titulo": "Applicant Portal", "descripcion": "Browse public calls, register, apply online, keep a virtual file, file objections, see results and take the virtual exam." },
             { "titulo": "Digital Selection", "descripcion": "Résumé review, technical evaluation and interview handled in the same flow, with a question bank for the exams." },
@@ -378,15 +340,15 @@
       "resumenLabel": "Project Solution",
       "breadcrumbLabel": "Breadcrumb",
       "ctaTitle": "Have a similar challenge?",
-      "ctaSubtitle": "Let's talk about how anvynt can help you solve it.",
-      "ctaButton": "Message us on WhatsApp",
-      "ctaWhatsappTemplate": "Hi, I'd like more information about how anvynt solved the {client} case.",
+      "ctaSubtitle": "Let's talk about how I can help you solve it.",
+      "ctaButton": "Message me on WhatsApp",
+      "ctaWhatsappTemplate": "Hi, I'd like more information about how you solved the {client} case.",
       "otrosCasosLabel": "Other Case Studies",
       "volverLabel": "Back to Case Studies"
     }
   },
   "planes": {
-    "title": "Our Service Packages",
+    "title": "My Service Packages",
     "cta": "Request a quote",
     "quote": {
       "button": "Request a custom quote",
@@ -501,7 +463,7 @@
       "button": "Request a custom quote",
       "whatsappMessage": "Hi, I'd like a quote for an anvynt subscription plan."
     },
-    "garantiasTitle": "How we work",
+    "garantiasTitle": "How I work",
     "garantias": [
       {
         "label": "Code transparency",
@@ -553,13 +515,19 @@
       }
     ]
   },
+  "cierre": {
+    "title": "Got a process that needs order?",
+    "text": "Tell me what you need in a couple of lines. I will reply myself, on WhatsApp, and we will see together whether I can help.",
+    "cta": "Message me on WhatsApp",
+    "whatsappMessage": "Hi Anival, I would like to tell you about my project."
+  },
   "footer": {
     "text": "© {year} anvynt — All rights reserved.",
     "tagline": "Software & technology",
     "location": "Peru"
   },
   "whatsapp": {
-    "floatingLabel": "Message us on WhatsApp",
+    "floatingLabel": "Message me on WhatsApp",
     "defaultMessage": "Hi, I'd like more information about anvynt's services."
   },
   "notFound": {

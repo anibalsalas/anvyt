@@ -16,7 +16,7 @@ src/
     fonts.js, globals.css, manifest.js, robots.js, sitemap.js
     icon.png, apple-icon.png, opengraph-image.png   # generados (ver scripts/)
   components/       # Nav, Hero, Nosotros, Planes, Beneficios, Casos, CasoDetalle, Retainer,
-                    # Footer, LangSwitch, WhatsAppFloatingButton (+ PlanCard; Servicios sin uso)
+                    # Footer, Cierre, LangSwitch, WhatsAppFloatingButton, WhatsAppIcon, DatosIA, SystemsPanel (+ PlanCard; Servicios y Beneficios sin uso)
   i18n/             # es.json, en.json, index.js — única fuente de textos
   lib/              # whatsapp.js (link wa.me), site.js (dominio/GA por env),
                     # casos.js, organizationSchema.js
@@ -28,7 +28,7 @@ scripts/
   gen-hero-bg.js       # genera public/images/fondoh.webp desde src/images/fondoh.png
 out/                # build estático generado (no editar a mano)
 ```
-Orden de secciones en la home: Hero → Nosotros → Planes → Beneficios → Casos → Retainer → Footer.
+Orden de secciones en la home: Hero → Casos → Sobre mí (Nosotros) → Datos IA → Planes → Retainer → Cierre → Footer. (Beneficios existe pero no se usa en la home.)
 
 ## Regla i18n
 - Todo texto visible (incluidos `aria-label`, `alt` y manifest) vive en `src/i18n/` — nada hardcodeado en componentes.
@@ -39,7 +39,9 @@ Orden de secciones en la home: Hero → Nosotros → Planes → Beneficios → C
 Definida en [tailwind.config.js](tailwind.config.js):
 - `brand` `#00D8DE` — cian del logo (acento sobre fondos oscuros)
 - `ink` `#14171B`, `carbon` `#24272C` — fondos/texto principal
-- `accent` `#2196F3` (+ `accent-deep`, `accent-light`) — acento estructural
+- `accent` `#00D7DA` — cian para bordes y fondos, no para texto sobre claro
+- `accent-deep` `#007477` — cian oscuro para texto sobre fondos claros (AA); `accent-light` `#8FCBFF` — texto sobre oscuros
+- Sobre `whatsapp` el texto e icono van en `ink` (el blanco no cumple contraste)
 - `whatsapp` `#25D366` — CTA de WhatsApp
 - Tipografía: Figtree (texto y títulos, clase `font-display` para títulos), JetBrains Mono. Nav y footer son oscuros (el logo es cian).
 

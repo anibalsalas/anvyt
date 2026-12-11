@@ -7,12 +7,11 @@ export default function Casos({ copy, locale }) {
     <section id="casos" className="bg-white px-4 py-24 sm:px-6 lg:px-8">
       <div className="mx-auto max-w-7xl">
         <div className="mb-12 max-w-xl">
-          <span className="font-mono text-xs uppercase tracking-[0.2em] text-accent-deep">04</span>
-          <h2 className="mt-3 font-display text-3xl font-bold tracking-wordmark text-carbon sm:text-4xl">
+          <h2 className="font-display text-3xl font-bold tracking-wordmark text-carbon sm:text-4xl">
             {copy.casos.title}
           </h2>
         </div>
-        <div className="grid grid-cols-1 gap-6 sm:grid-cols-3">
+        <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
           {copy.casos.items.map((caso, index) => (
             <Link
               key={caso.slug}
@@ -22,7 +21,9 @@ export default function Casos({ copy, locale }) {
               <span className="font-mono text-xs text-accent-deep">{String(index + 1).padStart(2, "0")}</span>
               <h3 className="mt-3 text-xl font-semibold tracking-wide text-carbon">{caso.client}</h3>
               <p className="mt-2 text-sm font-semibold text-accent-deep">{caso.result}</p>
-              <p className="mt-3 flex-1 text-carbon/70">{caso.description}</p>
+              <div className="mt-3 flex-1">
+                <p className="line-clamp-4 text-carbon/70">{caso.description}</p>
+              </div>
               <span className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-accent-deep">
                 {copy.casos.verCasoLabel}
                 <span aria-hidden="true" className="transition-transform group-hover:translate-x-1">→</span>

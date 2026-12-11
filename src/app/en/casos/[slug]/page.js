@@ -47,7 +47,7 @@ export default function CasoPage({ params }) {
   return (
     <>
       <Nav copy={copy} locale="en" otherLocaleHref={`/casos/${caso.slug}`} />
-      <main>
+      <main id="contenido">
         <CasoDetalle copy={copy} locale="en" caso={caso} />
       </main>
       <Footer copy={copy} locale="en" />

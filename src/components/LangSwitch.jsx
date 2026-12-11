@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 
 function FlagUS() {
   return (
@@ -34,6 +34,8 @@ const LOCALES = {
 export default function LangSwitch({ locale, href, label, listLabel }) {
   const [open, setOpen] = useState(false);
   const rootRef = useRef(null);
+  const buttonRef = useRef(null);
+  const menuId = useId();
 
   const current = LOCALES[locale] ?? LOCALES.es;
   const otherCode = locale === "es" ? "en" : "es";
@@ -46,7 +48,9 @@ export default function LangSwitch({ locale, href, label, listLabel }) {
       if (rootRef.current && !rootRef.current.contains(e.target)) setOpen(false);
     }
     function onKeyDown(e) {
-      if (e.key === "Escape") setOpen(false);
+      if (e.key !== "Escape") return;
+      setOpen(false);
+      if (rootRef.current?.contains(document.activeElement)) buttonRef.current?.focus();
     }
 
     document.addEventListener("mousedown", onPointerDown);
@@ -58,12 +62,20 @@ export default function LangSwitch({ locale, href, label, listLabel }) {
   }, [open]);
 
   return (
-    <div ref={rootRef} className="relative shrink-0">
+    <div
+      ref={rootRef}
+      className="relative shrink-0"
+      onBlur={(e) => {
+        // Cierra al salir con Tab; relatedTarget nulo (clic en Safari) no cuenta.
+        if (e.relatedTarget && !e.currentTarget.contains(e.relatedTarget)) setOpen(false);
+      }}
+    >
       <button
+        ref={buttonRef}
         type="button"
-        aria-haspopup="listbox"
         aria-expanded={open}
-        aria-label={label}
+        aria-controls={open ? menuId : undefined}
+        aria-label={`${current.label}: ${label}`}
         onClick={() => setOpen((v) => !v)}
         className="flex items-center gap-1.5 rounded-full border border-white/20 py-1 pl-1 pr-2.5 transition-transform hover:-translate-y-0.5 hover:shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
       >
@@ -86,23 +98,24 @@ export default function LangSwitch({ locale, href, label, listLabel }) {
 
       {open && (
         <ul
-          role="listbox"
+          id={menuId}
           aria-label={listLabel}
           className="absolute right-0 top-full z-50 mt-2 min-w-[8rem] overflow-hidden rounded-xl border border-carbon/10 bg-white py-1 shadow-lg"
         >
-          <li role="option" aria-selected="true">
-            <span className="flex w-full items-center gap-2 bg-carbon/5 px-3 py-1.5 font-display text-sm text-carbon">
+          <li>
+            <span aria-current="true" className="flex w-full items-center gap-2 bg-carbon/5 px-3 py-1.5 font-display text-sm text-carbon">
               <span className="flex h-4 w-4 shrink-0 items-center justify-center overflow-hidden rounded-full">
                 <current.Flag />
               </span>
               {current.label}
             </span>
           </li>
-          <li role="option" aria-selected="false">
+          <li>
             <a
               href={href}
+              hrefLang={other.code}
               onClick={() => setOpen(false)}
-              className="flex w-full items-center gap-2 px-3 py-1.5 font-display text-sm text-carbon transition-colors hover:bg-carbon/5"
+              className="flex w-full items-center gap-2 px-3 py-1.5 font-display text-sm text-carbon transition-colors hover:bg-carbon/5 focus-visible:bg-carbon/10"
             >
               <span className="flex h-4 w-4 shrink-0 items-center justify-center overflow-hidden rounded-full">
                 <other.Flag />

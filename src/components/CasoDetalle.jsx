@@ -56,13 +56,13 @@ export default function CasoDetalle({ copy, locale, caso }) {
             {caso.client}
           </div>
 
-          <h1 className="mt-4 max-w-3xl font-display text-3xl font-bold leading-[1.1] tracking-wordmark text-white sm:text-4xl md:text-5xl">
+          <h1 className="mt-4 max-w-4xl text-balance font-display text-3xl font-bold leading-[1.15] tracking-wide text-white sm:text-4xl">
             {caso.result}
           </h1>
         </div>
       </section>
 
-      <main className="bg-white px-4 py-16 sm:px-6 lg:px-8">
+      <div className="bg-white px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-7xl">
           <div className="relative mb-14 flex aspect-[21/9] w-full items-center justify-between overflow-hidden rounded-2xl bg-ink px-6 sm:px-12">
             <div className="pointer-events-none absolute inset-0 bg-blueprint opacity-20" />
@@ -81,7 +81,7 @@ export default function CasoDetalle({ copy, locale, caso }) {
             />
           </div>
 
-          <div className="grid grid-cols-1 gap-12 lg:grid-cols-[1fr_320px]">
+          <div className="grid grid-cols-1 gap-12 lg:grid-cols-[minmax(0,42rem)_320px] lg:justify-between">
             <article className="min-w-0">
               <section>
                 <h2 className="font-display text-2xl font-bold tracking-wordmark text-carbon">{t.clienteLabel}</h2>
@@ -171,7 +171,7 @@ export default function CasoDetalle({ copy, locale, caso }) {
             </aside>
           </div>
         </div>
-      </main>
+      </div>
 
       <section className="relative overflow-hidden bg-ink px-4 py-16 text-center sm:px-6 lg:px-8">
         <div className="pointer-events-none absolute inset-0 bg-blueprint opacity-20" />
@@ -182,7 +182,7 @@ export default function CasoDetalle({ copy, locale, caso }) {
             href={whatsappLink(ctaMessage)}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-8 inline-block rounded-full bg-whatsapp px-8 py-3 text-base font-semibold text-white transition-colors hover:bg-whatsapp/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-whatsapp"
+            className="mt-8 inline-block rounded-full bg-whatsapp px-8 py-3 text-base font-semibold text-ink transition-colors hover:bg-whatsapp/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-whatsapp"
           >
             {t.ctaButton}
           </a>

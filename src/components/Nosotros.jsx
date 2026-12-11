@@ -9,8 +9,6 @@ export default function Nosotros({ copy }) {
     <section id="nosotros" className="bg-mist px-4 py-24 sm:px-6 lg:px-8">
       <div className="mx-auto max-w-7xl">
         <div className="flex items-center gap-2 font-mono text-xs uppercase tracking-[0.2em] text-accent-deep">
-          <span className="font-mono text-xs text-accent-deep">01</span>
-          <span className="h-px w-4 bg-accent-deep" />
           {n.eyebrow}
         </div>
 
@@ -32,7 +30,7 @@ export default function Nosotros({ copy }) {
               href={whatsappLink(n.whatsappMessage)}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-8 inline-flex items-center gap-2 rounded-full bg-whatsapp px-7 py-3 text-sm font-semibold text-white transition-colors hover:bg-whatsapp/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-whatsapp"
+              className="mt-8 inline-flex items-center gap-2 rounded-full bg-whatsapp px-7 py-3 text-sm font-semibold text-ink transition-colors hover:bg-whatsapp/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-deep"
             >
               {n.cta}
               <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">

@@ -48,10 +48,13 @@ function PlanModal({ plan, labels, titleId, onClose }) {
       if (!focusables || focusables.length === 0) return;
       const first = focusables[0];
       const last = focusables[focusables.length - 1];
-      if (e.shiftKey && document.activeElement === first) {
+      // El propio diálogo (foco inicial) y cualquier elemento externo cuentan como borde.
+      const active = document.activeElement;
+      const outside = !dialogRef.current.contains(active);
+      if (e.shiftKey && (outside || active === first || active === dialogRef.current)) {
         e.preventDefault();
         last.focus();
-      } else if (!e.shiftKey && document.activeElement === last) {
+      } else if (!e.shiftKey && (outside || active === last)) {
         e.preventDefault();
         first.focus();
       }
@@ -120,7 +123,7 @@ function PlanModal({ plan, labels, titleId, onClose }) {
             href={whatsappLink(plan.whatsappMessage)}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex w-full items-center justify-center rounded-full bg-whatsapp px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-whatsapp/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-whatsapp"
+            className="flex w-full items-center justify-center rounded-full bg-whatsapp px-5 py-3 text-sm font-semibold text-ink transition-colors hover:bg-whatsapp/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-whatsapp"
           >
             {labels.cta}
           </a>
@@ -139,19 +142,25 @@ export default function PlanCard({ plan, labels, featured }) {
     <div
       className={`relative flex flex-col justify-between rounded-2xl border bg-carbon p-6 text-left transition-all duration-300 ${
         featured
-          ? "border-accent shadow-xl shadow-accent/20 sm:-translate-y-3"
+          ? "border-accent shadow-xl shadow-accent/20 xl:-translate-y-3"
           : "border-white/10 hover:-translate-y-1 hover:border-accent-light/30"
       }`}
     >
       <div>
         <div className="flex min-h-[5.25rem] flex-col items-center justify-center text-center">
-          <h3 className="text-xl font-bold uppercase tracking-wide text-white">{plan.name}</h3>
+          <h3 className="text-balance text-xl font-bold uppercase tracking-wide text-white">{plan.name}</h3>
         </div>
 
         <p className="mt-3 text-white/70">{plan.tagline}</p>
 
         <div className="mt-5">
-          <p className="font-mono text-2xl font-bold text-accent-light">{plan.price}</p>
+          <p
+            className={`font-bold text-accent-light ${
+              /\d/.test(plan.price) ? "font-mono text-2xl" : "text-balance text-lg leading-8"
+            }`}
+          >
+            {plan.price}
+          </p>
         </div>
 
         <button

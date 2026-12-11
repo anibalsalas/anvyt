@@ -27,10 +27,12 @@ function CasoModal({ d, onClose }) {
       if (!focusables || focusables.length === 0) return;
       const first = focusables[0];
       const last = focusables[focusables.length - 1];
-      if (e.shiftKey && document.activeElement === first) {
+      const active = document.activeElement;
+      const outside = !dialogRef.current.contains(active);
+      if (e.shiftKey && (outside || active === first)) {
         e.preventDefault();
         last.focus();
-      } else if (!e.shiftKey && document.activeElement === last) {
+      } else if (!e.shiftKey && (outside || active === last)) {
         e.preventDefault();
         first.focus();
       }
@@ -105,19 +107,19 @@ function CasoModal({ d, onClose }) {
             placeholder={d.placeholder}
             aria-label={d.modalTitle}
             aria-invalid={error}
-            className="w-full resize-none rounded-2xl border border-white/20 bg-ink px-4 py-3 text-sm text-white placeholder:text-white/40 focus:border-brand focus:outline-none"
+            className="w-full resize-none rounded-2xl border border-white/20 bg-ink px-4 py-3 text-sm text-white placeholder:text-white/50 focus:border-brand focus:outline-none"
           />
           <div className="flex items-center justify-between text-xs">
             <span role="alert" className="text-red-400">
               {error ? d.empty : ""}
             </span>
-            <span className="font-mono text-white/40">
+            <span className="font-mono text-white/55">
               {text.length}/{MAX_CHARS}
             </span>
           </div>
           <button
             type="submit"
-            className="flex w-full items-center justify-center rounded-full bg-whatsapp px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-whatsapp/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-whatsapp"
+            className="flex w-full items-center justify-center rounded-full bg-whatsapp px-5 py-3 text-sm font-semibold text-ink transition-colors hover:bg-whatsapp/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-whatsapp"
           >
             {d.send}
           </button>
@@ -137,7 +139,7 @@ export default function DatosIAContacto({ d }) {
         type="button"
         aria-haspopup="dialog"
         onClick={() => setOpen(true)}
-        className="mt-6 inline-flex w-full items-center justify-center rounded-full bg-whatsapp px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-whatsapp/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-whatsapp"
+        className="mt-6 inline-flex w-full items-center justify-center rounded-full bg-whatsapp px-5 py-2.5 text-sm font-semibold text-ink transition-colors hover:bg-whatsapp/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-whatsapp"
       >
         {d.cta}
       </button>

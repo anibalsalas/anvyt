@@ -18,7 +18,7 @@ export default function NotFoundPage() {
         <p className="mt-3 text-white/70">{t.text}</p>
         <a
           href="/"
-          className="mt-8 inline-block rounded-full bg-whatsapp px-8 py-3 font-semibold text-white transition-colors hover:bg-whatsapp/90"
+          className="mt-8 inline-block rounded-full bg-whatsapp px-8 py-3 font-semibold text-ink transition-colors hover:bg-whatsapp/90"
         >
           {t.cta}
         </a>

@@ -1,92 +1,66 @@
 import QuoteCTA from "@/components/QuoteCTA";
-import Icon from "@/components/icons";
-import HeroVisual from "@/components/HeroVisual";
+import SystemsPanel from "@/components/SystemsPanel";
 
-function IndustryPill({ item }) {
-  return (
-    <span className="group/pill flex shrink-0 items-center gap-2.5 rounded-2xl border border-white/15 bg-white/[0.04] px-5 py-3.5 text-sm font-semibold text-white/90 backdrop-blur-sm transition-colors hover:border-brand hover:bg-brand hover:text-navy">
-      <Icon name={item.icon} className="h-6 w-6 text-brand transition-colors group-hover/pill:text-navy" />
-      {item.label}
-    </span>
-  );
-}
-
-export default function Hero({ copy }) {
+export default function Hero({ copy, locale }) {
   const h = copy.hero;
-  const loop = [...h.industries, ...h.industries];
 
   return (
     <section id="inicio" className="relative overflow-hidden bg-navy pt-32 sm:pt-40">
-      {/* fondo: degradados de marca */}
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_75%_30%,rgba(0,216,222,0.14),transparent_55%),radial-gradient(ellipse_at_90%_60%,rgba(124,58,237,0.18),transparent_50%),radial-gradient(ellipse_at_0%_100%,rgba(0,216,222,0.12),transparent_45%)]" />
-      <div className="pointer-events-none absolute inset-0 bg-blueprint opacity-[0.07]" />
+      {/* fondo: un solo resplandor cian y cuadrícula técnica que se desvanece */}
+      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_80%_25%,rgba(0,216,222,0.12),transparent_55%)]" />
+      <div className="pointer-events-none absolute inset-0 bg-blueprint opacity-[0.08] [mask-image:linear-gradient(180deg,#000,transparent_85%)]" />
 
-      <div className="relative mx-auto grid max-w-7xl items-center gap-14 px-4 sm:px-6 lg:px-8 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
+      <div className="relative mx-auto grid max-w-7xl items-center gap-14 px-4 sm:px-6 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16 lg:px-8">
         <div>
-          <h1 className="font-display text-4xl font-bold leading-[1.05] tracking-tight text-white sm:text-5xl lg:text-[3.5rem]">
+          <p className="flex items-center gap-2.5 font-mono text-xs uppercase tracking-[0.18em] text-white/60">
+            <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-brand" />
+            {h.eyebrow}
+          </p>
+
+          <h1 className="mt-6 font-display text-4xl font-bold leading-[1.05] tracking-tight text-white sm:text-5xl xl:text-[3.5rem]">
             {h.title}{" "}
-            <span className="relative inline-block bg-gradient-to-r from-brand to-sky-400 bg-clip-text text-transparent">
+            <span className="relative inline-block text-brand">
               {h.titleHighlight}
               <svg viewBox="0 0 200 12" preserveAspectRatio="none" className="absolute -bottom-2 left-0 h-2 w-full" aria-hidden="true" fill="none">
-                <path d="M2 8 C 50 2, 120 2, 198 6" stroke="url(#hero-hl)" strokeWidth="2.5" strokeLinecap="round" />
-                <defs>
-                  <linearGradient id="hero-hl" x1="0" x2="1">
-                    <stop offset="0" stopColor="#00D8DE" />
-                    <stop offset="1" stopColor="#8B5CF6" />
-                  </linearGradient>
-                </defs>
+                <path d="M2 8 C 50 2, 120 2, 198 6" stroke="currentColor" strokeOpacity="0.7" strokeWidth="2.5" strokeLinecap="round" />
               </svg>
             </span>
           </h1>
 
           <p className="mt-8 max-w-xl text-base leading-relaxed text-white/75 sm:text-lg sm:leading-8">{h.subtitle}</p>
 
-          <div className="mt-10 flex flex-wrap items-center gap-4 sm:gap-5">
-            <QuoteCTA
-              variant="hero"
-              copy={copy.planes.quote}
-              label={h.cta}
-              whatsappMessage={h.whatsappMessage}
-            />
+          <div className="mt-10 flex flex-wrap items-center gap-x-7 gap-y-4">
+            <QuoteCTA variant="hero" copy={copy.planes.quote} label={h.cta} whatsappMessage={h.whatsappMessage} />
             <a
               href="#casos"
-              className="inline-flex items-center gap-2.5 rounded-full border border-white/30 px-6 py-3.5 text-base font-semibold text-white transition-colors hover:border-brand hover:text-brand focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white/60"
+              className="group inline-flex items-center gap-2 py-3 text-base font-semibold text-white/80 underline decoration-white/30 underline-offset-[6px] transition-colors hover:text-brand hover:decoration-brand focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand"
             >
-              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
-                <path d="M4 3l11 6-11 6V3z" stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round" />
-              </svg>
-              {h.secondaryCta}
+              {h.systemsLink}
+              <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-y-0.5">
+                ↓
+              </span>
             </a>
           </div>
+        </div>
 
-          <ul className="mt-10 flex flex-wrap gap-x-8 gap-y-3 border-t border-white/10 pt-6 text-sm text-white/70">
-            {h.checks.map((c) => (
-              <li key={c} className="flex items-center gap-2">
-                <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true" className="text-brand">
-                  <circle cx="10" cy="10" r="9" stroke="currentColor" strokeWidth="1.4" />
-                  <path d="M6 10.5l2.5 2.5L14 7.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-                </svg>
-                {c}
+        <SystemsPanel systems={h.systems} locale={locale} />
+      </div>
+
+      <div className="relative mx-auto mt-20 max-w-7xl px-4 pb-12 sm:mt-24 sm:px-6 lg:px-8">
+        <div className="flex flex-col gap-3 border-t border-white/10 pt-6 sm:flex-row sm:items-baseline sm:gap-8">
+          <p className="shrink-0 font-mono text-xs uppercase tracking-[0.18em] text-white/50">{h.industriesLabel}</p>
+          <ul className="flex flex-wrap gap-x-3 gap-y-1 text-sm text-white/70">
+            {h.industries.map((label, i) => (
+              <li key={label} className="flex items-center gap-3">
+                {i > 0 && (
+                  <span aria-hidden="true" className="text-brand/60">
+                    /
+                  </span>
+                )}
+                {label}
               </li>
             ))}
           </ul>
-        </div>
-
-        <HeroVisual visual={h.visual} />
-      </div>
-
-      {/* industrias en movimiento (se pausa al pasar el cursor) */}
-      <div
-        role="region"
-        aria-label={h.industriesLabel}
-        className="group relative mt-20 pb-16 sm:mt-24 [mask-image:linear-gradient(90deg,transparent,#000_8%,#000_92%,transparent)]"
-      >
-        <div className="flex w-max gap-4 animate-marquee group-hover:[animation-play-state:paused]">
-          {loop.map((item, i) => (
-            <span key={i} aria-hidden={i >= h.industries.length ? "true" : undefined}>
-              <IndustryPill item={item} />
-            </span>
-          ))}
         </div>
       </div>
     </section>

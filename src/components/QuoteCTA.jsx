@@ -30,7 +30,7 @@ export default function QuoteCTA({ copy, variant = "section", whatsappMessage, l
         href={href}
         target="_blank"
         rel="noopener noreferrer"
-        className="group inline-flex h-12 items-center justify-center gap-2 whitespace-nowrap rounded-full border-2 border-brand bg-brand px-[30px] text-base font-semibold leading-none text-ink transition-[background-color,border-color] duration-300 ease-in-out hover:border-[#8fe8ea] hover:bg-[#8fe8ea] focus-visible:border-[#8fe8ea] focus-visible:bg-[#8fe8ea] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand"
+        className="group inline-flex min-h-12 items-center justify-center gap-2 text-balance py-2.5 text-center rounded-full border-2 border-brand bg-brand px-[30px] text-base font-semibold leading-snug text-ink transition-[background-color,border-color] duration-300 ease-in-out hover:border-[#8fe8ea] hover:bg-[#8fe8ea] focus-visible:border-[#8fe8ea] focus-visible:bg-[#8fe8ea] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand"
       >
         <span>{buttonText}</span>
         <svg
