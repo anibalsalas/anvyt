@@ -2,6 +2,25 @@
 @tailwind components;
 @tailwind utilities;
 
+/*
+ * Tokens de color (canales RGB para que Tailwind aplique opacidad: bg-brand/20).
+ * brand: cian del logo, acento sobre oscuros. accent: bordes y fondos, no texto sobre claro.
+ * accent-deep: texto cian sobre claros (AA). accent-light: texto sobre oscuros.
+ * Sobre whatsapp el texto va en ink: el blanco no cumple contraste.
+ */
+:root {
+  --color-carbon: 36 39 44;        /* #24272C */
+  --color-ink: 20 23 27;           /* #14171B */
+  --color-navy: 2 11 26;           /* #020B1A */
+  --color-brand: 0 216 222;        /* #00D8DE */
+  --color-accent: 0 215 218;       /* #00D7DA */
+  --color-accent-deep: 0 116 119;  /* #007477 */
+  --color-accent-light: 143 203 255; /* #8FCBFF */
+  --color-mist: 242 243 245;       /* #F2F3F5 */
+  --color-whatsapp: 37 211 102;    /* #25D366 */
+  --color-whatsapp-hover: 75 224 138; /* #4BE08A */
+}
+
 html {
   scroll-behavior: smooth;
 }
@@ -40,4 +59,24 @@ body {
 .plan-modal-in { animation: plan-modal-in 220ms ease-out; }
 @media (prefers-reduced-motion: reduce) {
   .plan-modal-in { animation: none; }
+}
+
+/*
+ * Estado inicial de lo que GSAP anima (components/motion). Solo con JS (clase .js en <html>, puesta antes de
+ * pintar) y movimiento permitido: sin JS o con reduced-motion todo se ve completo y estático.
+ * Nodos: visibility hidden + opacity 0 (GSAP los muestra con autoAlpha). Conectores: barrido scaleX.
+ */
+@media (prefers-reduced-motion: no-preference) {
+  .js [data-draw] {
+    transform: scaleX(0);
+  }
+  .js [data-node] {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+
+/* Única animación continua (scrub ligado al scroll): se promueve a su propia capa. */
+[data-progress] {
+  will-change: transform;
 }

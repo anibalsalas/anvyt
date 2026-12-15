@@ -1,0 +1,218 @@
+{
+  "govtech": {
+    "metaTitle": "anvynt GovTech: software, interoperabilidad e IA para municipalidades y entidades públicas",
+    "metaDescription": "Modernización, interoperabilidad, gestión documental y analítica para municipalidades y entidades públicas del Perú, con IA supervisada y seguridad desde el diseño.",
+    "title": "Tecnología inteligente para una gestión pública moderna.",
+    "intro": "anvynt complementa las capacidades tecnológicas de las entidades públicas con módulos especializados, integraciones y automatización, sin reemplazar la infraestructura que ya funciona.",
+    "availabilityTitle": "Línea en preparación",
+    "availabilityText": "anvynt GovTech está en preparación. Por ahora se atienden solo solicitudes de información técnica, sin propuestas comerciales.",
+    "ctaInfo": "Solicitar información técnica",
+    "ctaInfoMessage": "Hola, quiero información técnica sobre anvynt GovTech. Entidad y tema de interés:",
+    "ctaSales": "Solicitar una reunión técnica",
+    "ctaSalesMessage": "Hola, quiero agendar una reunión técnica sobre anvynt GovTech. Entidad y necesidad:",
+    "breadcrumbHome": "Inicio",
+    "breadcrumbLabel": "Ruta de navegación",
+    "problems": {
+      "title": "Los problemas que se repiten",
+      "items": [
+        {
+          "title": "Sistemas que ya no alcanzan",
+          "text": "Aplicaciones heredadas difíciles de mantener, sin documentación y que nadie se atreve a tocar."
+        },
+        {
+          "title": "Información que no se comunica",
+          "text": "Rentas, trámite, RR. HH. y presupuesto en sistemas separados que obligan a reprocesar datos."
+        },
+        {
+          "title": "Metas con plazos y pocas manos",
+          "text": "Compromisos de gestión que exigen datos confiables y oportunos, con equipos de TI reducidos."
+        },
+        {
+          "title": "Plataformas del Estado por implementar",
+          "text": "Gestión documental, mesa de partes digital, firma digital e interoperabilidad que requieren implementación e integración."
+        }
+      ]
+    },
+    "families": {
+      "title": "Familias de soluciones",
+      "intro": "Cada familia se aborda como módulos que se integran a lo existente. El estado indica qué puede ofrecerse hoy y qué se desarrolla bajo demanda.",
+      "statusLabels": {
+        "service": "Servicio profesional",
+        "on-demand": "Desarrollo bajo demanda",
+        "roadmap": "En el roadmap"
+      },
+      "items": [
+        {
+          "slug": "tributaria",
+          "title": "Gestión tributaria y económica",
+          "status": "service",
+          "focus": "Analítica de recaudación y apoyo a las metas de recaudación predial, sobre el sistema de rentas que la entidad ya usa.",
+          "items": [
+            "Analítica de recaudación",
+            "Depuración y calidad del padrón",
+            "Emisión y notificación masiva",
+            "Rentas y fiscalización bajo demanda"
+          ]
+        },
+        {
+          "slug": "talento",
+          "title": "Gestión del talento humano",
+          "status": "on-demand",
+          "focus": "Procesos de personal con trazabilidad, integrados a los registros del sector público.",
+          "items": [
+            "Recursos humanos y legajos",
+            "Planillas y procesos administrativos",
+            "Convocatorias en línea"
+          ]
+        },
+        {
+          "slug": "documental",
+          "title": "Gestión documental y atención ciudadana",
+          "status": "service",
+          "focus": "Implementación e integración de plataformas documentales, mesa de partes y seguimiento de expedientes.",
+          "items": [
+            "Trámite documentario",
+            "Mesa de partes virtual",
+            "Seguimiento de expedientes",
+            "Licencias de funcionamiento"
+          ]
+        },
+        {
+          "slug": "institucional",
+          "title": "Gestión municipal e institucional",
+          "status": "roadmap",
+          "focus": "Microsistemas para procesos institucionales específicos, priorizados según demanda validada.",
+          "items": [
+            "Control patrimonial",
+            "Seguimiento de metas institucionales",
+            "Gestión de obras",
+            "Analítica institucional",
+            "Fiscalización municipal",
+            "Chatbot de orientación al ciudadano"
+          ]
+        },
+        {
+          "slug": "modernizacion",
+          "title": "Modernización y arquitectura tecnológica",
+          "status": "service",
+          "focus": "Ingeniería para modernizar, integrar y asegurar los sistemas que la entidad ya tiene.",
+          "items": [
+            "Modernización de sistemas heredados",
+            "Integraciones e interoperabilidad",
+            "Seguridad de aplicaciones",
+            "Arquitectura y auditoría técnica"
+          ]
+        }
+      ]
+    },
+    "ai": {
+      "title": "Inteligencia artificial institucional, con control",
+      "intro": "La IA asiste a los servidores; no toma decisiones administrativas. Se aplica solo donde aporta y con supervisión humana.",
+      "levels": [
+        {
+          "title": "Automatización asistida",
+          "text": "La IA prepara: clasifica expedientes, extrae datos de documentos y redacta borradores de informes."
+        },
+        {
+          "title": "Recomendación",
+          "text": "La IA sugiere: señala inconsistencias o prioridades y una persona decide."
+        },
+        {
+          "title": "Decisión administrativa",
+          "text": "Siempre humana. Tributos, sanciones, adjudicaciones y actos administrativos no se delegan a la IA."
+        }
+      ],
+      "uses": [
+        "Asistentes sobre directivas y procedimientos autorizados",
+        "Clasificación y derivación asistida de expedientes",
+        "Extracción de datos de documentos",
+        "Orientación al ciudadano con derivación a personal"
+      ]
+    },
+    "interop": {
+      "title": "Modernización e interoperabilidad",
+      "text": "Los nuevos módulos conversan con lo que la entidad ya usa y con las plataformas del Estado, previa evaluación técnica de cada integración.",
+      "nodes": {
+        "entity": "Sistemas de la entidad",
+        "anvynt": "Módulos anvynt",
+        "state": "Plataformas del Estado"
+      },
+      "entityItems": [
+        "Rentas",
+        "Trámite",
+        "RR. HH.",
+        "Excel y archivos"
+      ],
+      "stateItems": [
+        "PIDE",
+        "Gestión documental",
+        "Firma digital",
+        "Facilita Perú"
+      ],
+      "note": "Toda integración se evalúa técnicamente; no se asume compatibilidad con sistemas de terceros."
+    },
+    "governance": {
+      "title": "Seguridad y gobernanza desde el diseño",
+      "items": [
+        {
+          "title": "Protección de datos personales",
+          "text": "Tratamiento según la Ley 29733 y su reglamento, con anvynt como encargado y la entidad como responsable."
+        },
+        {
+          "title": "Seguridad de la información",
+          "text": "Controles alineados a la NTP-ISO/IEC 27001 que las entidades aplican, trasladados al desarrollo."
+        },
+        {
+          "title": "IA responsable",
+          "text": "Supervisión humana, trazabilidad y evaluación de riesgos conforme a la Ley 31814 y su reglamento."
+        },
+        {
+          "title": "Accesibilidad",
+          "text": "Interfaces diseñadas según WCAG 2.2, el estándar de los lineamientos de accesibilidad digital del Estado."
+        },
+        {
+          "title": "Separación por entidad",
+          "text": "La información de cada entidad se aísla; ningún dato se comparte entre instituciones."
+        },
+        {
+          "title": "Registro de operaciones",
+          "text": "Cada acción relevante queda registrada para auditoría."
+        }
+      ]
+    },
+    "method": {
+      "title": "Cómo se implementa",
+      "steps": [
+        {
+          "title": "Diagnóstico",
+          "text": "Entender procesos, normativa y sistemas existentes."
+        },
+        {
+          "title": "Priorización",
+          "text": "Elegir el módulo con mayor impacto y menor riesgo."
+        },
+        {
+          "title": "Diseño",
+          "text": "Especificaciones verificables y arquitectura de integración."
+        },
+        {
+          "title": "Piloto",
+          "text": "Implementación acotada con usuarios reales."
+        },
+        {
+          "title": "Despliegue",
+          "text": "Puesta en producción progresiva y capacitación."
+        },
+        {
+          "title": "Transferencia",
+          "text": "Documentación y conocimiento para el equipo de la entidad."
+        }
+      ]
+    },
+    "experience": {
+      "title": "Experiencia, no promesas",
+      "text": "El fundador de anvynt ha desarrollado sistemas para entidades públicas en recursos humanos, gestión de datos y convocatorias. Esa trayectoria es profesional y personal: no son contratos de anvynt.",
+      "link": "Conocer la trayectoria"
+    }
+  }
+}

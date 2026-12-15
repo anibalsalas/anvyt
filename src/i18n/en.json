@@ -1,194 +1,162 @@
 {
   "meta": {
-    "title": "anvynt | Custom Software Development",
-    "description": "anvynt builds custom software for businesses: websites, platforms, and digital solutions, with direct support via WhatsApp."
+    "title": "anvynt | Software, AI and automation for businesses and public entities",
+    "description": "anvynt designs custom software, AI-powered automation and specialized products for businesses and public entities in Peru, integrated with the tools they already use."
   },
   "nav": {
     "skipLink": "Skip to content",
     "brand": "anvynt",
     "links": [
-      { "label": "Case Studies", "href": "#casos" },
-      { "label": "About Me", "href": "#nosotros" },
-      { "label": "Data & AI", "href": "#datos-ia" },
-      { "label": "Plans", "href": "#planes" }
+      {
+        "label": "Solutions",
+        "href": "soluciones"
+      },
+      {
+        "label": "GovTech",
+        "href": "govtech"
+      },
+      {
+        "label": "Products",
+        "href": "productos"
+      },
+      {
+        "label": "About",
+        "href": "nosotros"
+      }
     ],
     "cta": "Message Me",
     "menuLabel": "Open menu",
     "langLabel": "Choose language",
-    "langListLabel": "Available languages"
+    "langListLabel": "Available languages",
+    "mainLabel": "Main navigation"
   },
   "hero": {
-    "title": "I transform your operation with",
-    "titleHighlight": "Software + AI",
-    "eyebrow": "Anival · software developer · Peru",
-    "subtitle": "I build and integrate modern, secure and scalable business solutions, powered by artificial intelligence to deliver more efficiency, control and better decisions.",
-    "cta": "Request a quote",
-    "systemsLink": "See the systems I built",
-    "whatsappMessage": "Hi, I'd like to request a quote from anvynt.",
-    "systems": {
-      "title": "Systems I built",
-      "viewCase": "View case",
-      "items": [
-        {
-          "slug": "moca",
-          "name": "MoCA",
-          "summary": "Attendance, leave and vacation management",
-          "scope": "Human Resources"
-        },
-        {
-          "slug": "fepma-verifica",
-          "name": "FEPMA Verifica",
-          "summary": "Data capture, validation and traceability",
-          "scope": "Data management"
-        },
-        {
-          "slug": "sisconv-convocatorias",
-          "name": "SISCONV",
-          "summary": "Job openings, applications and online selection",
-          "scope": "Recruitment"
-        }
+    "title": "Software, AI and automation that",
+    "titleHighlight": "bring order to your operation",
+    "subtitle": "anvynt designs custom solutions and specialized products for businesses and public entities, integrated with the tools you already use.",
+    "cta": "Tell me what you want to improve",
+    "whatsappMessage": "Hi, I'd like to improve a process in my organization. My case:",
+    "diagnosticoLink": "Take the free assessment",
+    "diagram": {
+      "label": "Diagram: the tools you already use connect to anvynt and produce useful information for making decisions.",
+      "inputsLabel": "What you already use",
+      "inputs": [
+        "Excel",
+        "WhatsApp",
+        "ERP",
+        "Documents"
+      ],
+      "core": "anvynt",
+      "coreCaption": "Software + AI",
+      "outputsLabel": "What you get",
+      "outputs": [
+        "Automated processes",
+        "Reliable data",
+        "Better decisions"
       ]
-    },
-    "industriesLabel": "Industries I serve",
-    "industries": [
-      "Public Sector",
-      "Healthcare",
-      "Education",
-      "Human Resources",
-      "Finance",
-      "Logistics"
-    ]
+    }
   },
-  "nosotros": {
-    "eyebrow": "About Me",
-    "title": "anvynt: Custom software development that turns chaos into growth.",
-    "titleHighlight": "chaos into growth",
-    "body": "I work with companies facing scattered processes and disconnected systems. I reorder the pieces of every problem into simple, solid, and scalable digital solutions. Beyond custom development, I add data analysis, automation, and artificial intelligence so your systems help you make decisions.",
-    "bodyHighlight": "simple, solid, and scalable digital solutions",
-    "cta": "Let's talk about your project",
-    "whatsappMessage": "Hi, I'd like to talk about how anvynt can help with my project.",
-    "comoTrabajamosTitle": "How I work",
-    "comoTrabajamosIntro": "I adapt to your structure and offer flexible engagement models:",
-    "comoTrabajamosItems": [
+  "lineas": {
+    "title": "One brand, three lines of work",
+    "intro": "Artificial intelligence, automation, architecture and security run through all three.",
+    "items": [
       {
-        "title": "Individual consulting & integration",
-        "detail": "Ideal for specific needs, invoiced as independent professional services (Recibos por Honorarios)."
+        "key": "business",
+        "title": "Businesses",
+        "text": "Custom solutions to sell more, collect payments better, save time and keep control of your business.",
+        "link": "See solutions"
       },
       {
-        "title": "Full dedicated team",
-        "detail": "If the project calls for it, I bring in a team and lead it, with official corporate invoicing (Boleta/Factura)."
+        "key": "govtech",
+        "title": "GovTech",
+        "text": "Modernization, interoperability and analytics for municipalities and public entities.",
+        "link": "Explore GovTech"
+      },
+      {
+        "key": "products",
+        "title": "Products",
+        "text": "In-house, specialized software for specific problems, with its actual status in plain view.",
+        "link": "See products"
       }
     ]
   },
-  "servicios": {
-    "title": "Services",
-    "cta": "Request via WhatsApp",
-    "items": [
+  "problemas": {
+    "title": "What do you need to improve in your business?",
+    "intro": "Pick a problem and see how it would be solved, what the AI does and what stays in your hands.",
+    "tabsLabel": "Problems anvynt solves"
+  },
+  "proceso": {
+    "title": "You don't need to change everything to start improving.",
+    "intro": "Start with the process that hurts the most and move forward with visible results at every step.",
+    "steps": [
       {
-        "title": "Web development",
-        "description": "Custom websites and web platforms, fast and optimized to turn visitors into customers.",
-        "whatsappMessage": "Hi, I'd like information about Web Development from anvynt."
+        "title": "Listen",
+        "text": "Understand how you work today and what takes up your time."
       },
       {
-        "title": "Custom systems",
-        "description": "Robust technology solutions to digitize, integrate, and scale your business's critical management and processes.",
-        "whatsappMessage": "Hi, I'd like information about Custom Systems from anvynt."
+        "title": "Assess",
+        "text": "Identify which processes are worth organizing first."
       },
       {
-        "title": "Web and mobile applications",
-        "description": "Connect with your users on any device through fast, secure, and highly scalable apps.",
-        "whatsappMessage": "Hi, I'd like information about Web and Mobile Applications from anvynt."
+        "title": "Prioritize",
+        "text": "Choose an improvement with clear impact and low risk."
+      },
+      {
+        "title": "Build",
+        "text": "Implement the first module, integrated with what you already use."
+      },
+      {
+        "title": "Measure",
+        "text": "Check with data whether the improvement works."
+      },
+      {
+        "title": "Scale",
+        "text": "Add modules only once the previous one is delivering results."
       }
     ]
   },
-  "datosIA": {
-    "eyebrow": "Added value",
-    "title": "Data and Artificial Intelligence",
-    "intro": "Beyond custom development, I bring data analysis, automation and AI so your systems don't just store information, they help you make decisions.",
+  "diferencial": {
+    "title": "More than software",
+    "intro": "The difference lies in how engineering is combined with knowledge of the processes.",
     "items": [
       {
-        "icon": "dashboard",
-        "title": "Business Intelligence",
-        "description": "Interactive dashboards in Power BI and web applications to track indicators and support decision-making."
+        "title": "Enterprise software engineering",
+        "text": "Architecture, databases, security and integrations built to last."
       },
       {
-        "icon": "layers",
-        "title": "Process Automation",
-        "description": "Python solutions that automate reports, Excel processing, data extraction and operational tasks."
+        "title": "Public sector experience",
+        "text": "Systems built around regulations, traceability and demanding users."
       },
       {
-        "icon": "chart",
-        "title": "Data Analysis",
-        "description": "Cleaning, integration and statistical analysis of databases to uncover patterns, trends and improvement opportunities."
+        "title": "AI applied with judgment",
+        "text": "Artificial intelligence where it adds value, with human oversight."
       },
       {
-        "icon": "network",
-        "title": "Machine Learning",
-        "description": "Predictive and classification models to solve specific business problems."
+        "title": "Integration with what you already use",
+        "text": "Excel, WhatsApp, your ERP or your systems: no need to start from scratch."
       },
       {
-        "icon": "trend",
-        "title": "Forecasting",
-        "description": "Sales, demand and indicator forecasts built with statistical models and time series."
+        "title": "Security by design",
+        "text": "Controlled access, operation logs and data protection."
       },
       {
-        "icon": "sparkle",
-        "title": "Artificial Intelligence",
-        "description": "AI applications, intelligent agents and task automation."
-      },
-      {
-        "icon": "map",
-        "title": "Geospatial Analysis",
-        "description": "Interactive maps, territorial analysis and visualization of geographic indicators."
+        "title": "Direct contact",
+        "text": "You talk to the person who designs and builds your solution."
       }
     ],
-    "stackLabel": "My stack",
-    "stack": [
-      "Python",
-      "SQL",
-      "Power BI",
-      "HTML",
-      "CSS",
-      "JavaScript"
-    ],
-    "stackText": "I integrate whatever tools each project needs.",
-    "cta": "Tell me about your case",
-    "modalTitle": "Tell me about your case",
-    "modalHint": "Write it in a few lines. When you send it, WhatsApp will open with your message ready to send to me.",
-    "placeholder": "E.g.: I need a dashboard that consolidates sales across my branches…",
-    "send": "Send via WhatsApp",
-    "empty": "Write your case before sending.",
-    "closeLabel": "Close",
-    "messagePrefix": "Hi, I would like to ask about anvynt’s data and AI services. My case:",
-    "refTag": "ANVYNT-WEB-DATOS"
-  },
-  "beneficios": {
-    "title": "Benefits",
-    "items": [
-      {
-        "title": "Tailored Solutions",
-        "description": "I develop personalized solutions for every client."
-      },
-      {
-        "title": "Ongoing Support",
-        "description": "I provide permanent technical support and maintenance."
-      },
-      {
-        "title": "Responsive Design",
-        "description": "The platforms I build are optimized for any device."
-      }
-    ]
+    "closing": "AI speeds things up. Engineering leads. The business sets the direction."
   },
   "casos": {
-    "title": "Systems I Successfully Implemented",
-    "verCasoLabel": "View full case",
+    "title": "Systems I built",
+    "verCasoLabel": "View the system",
     "items": [
       {
         "slug": "moca",
+        "system": "MoCA",
         "client": "National Civil Defense Institute (INDECI)",
         "result": "Attendance, leave, and vacations in a single system, with monthly reports ready for deduction calculations.",
         "description": "MoCA (Attendance Control Module) is the internal application INDECI uses, within its Integrated Human Resources System, to manage its employees' working hours. I developed it to record punctuality, check-ins, check-outs, and time on site, process leave slips, licenses, and the vacation schedule, and consolidate each employee's monthly record for administrative reports and deduction calculations.",
-        "metaTitle": "Attendance, Leave, and Vacation Control for the Public Sector | anvynt Case Study",
+        "metaTitle": "Attendance, Leave and Vacation Control for the Public Sector | anvynt founder's track record",
         "metaDescription": "MoCA: the Attendance Control Module I built for INDECI to manage attendance, leave, licenses, vacations, and monthly reports for its staff.",
         "industria": "Public Sector — Civil Defense",
         "resumenSolucion": "Attendance, leave, and vacation module with monthly per-employee reports.",
@@ -237,10 +205,11 @@
       },
       {
         "slug": "fepma-verifica",
+        "system": "FEPMA Verifica",
         "client": "Ombudsman's Office (FEPMA)",
         "result": "100% auditable platform with smart validations and full information traceability.",
         "description": "Data collection and consolidation processes were carried out manually, generating inconsistencies and making institutional analysis difficult. I developed FEPMA Verifica, a web system that automates data capture, incorporates validation rules and dynamic forms, ensures integrity control and traceability for every record, and exports solid, consistent information ready for data analysis and the generation of statistical indicators for national management and oversight.",
-        "metaTitle": "Data Automation for the Ombudsman's Office | anvynt Case Study",
+        "metaTitle": "Data Automation for the Ombudsman's Office | anvynt founder's track record",
         "metaDescription": "FEPMA Verifica: the platform I built to automate the capture, validation, and traceability of the Ombudsman's Office's institutional data.",
         "industria": "Public Sector — Ombudsman's Office",
         "resumenSolucion": "Data capture and validation platform with full traceability per record.",
@@ -263,9 +232,18 @@
         "solucion": {
           "texto": "I developed FEPMA Verifica, a web system that automates data capture and applies smart validations to every record, delivering solid information ready for national oversight.",
           "capacidades": [
-            { "titulo": "Automated Data Capture", "descripcion": "Dynamic forms that replace manual collection and reduce the margin for error." },
-            { "titulo": "Smart Validation", "descripcion": "Validation and integrity rules applied at the moment of capture, not after the fact." },
-            { "titulo": "Per-Record Traceability", "descripcion": "Every record is linked to its origin and history, available for audit." }
+            {
+              "titulo": "Automated Data Capture",
+              "descripcion": "Dynamic forms that replace manual collection and reduce the margin for error."
+            },
+            {
+              "titulo": "Smart Validation",
+              "descripcion": "Validation and integrity rules applied at the moment of capture, not after the fact."
+            },
+            {
+              "titulo": "Per-Record Traceability",
+              "descripcion": "Every record is linked to its origin and history, available for audit."
+            }
           ]
         },
         "impacto": {
@@ -280,10 +258,11 @@
       },
       {
         "slug": "sisconv-convocatorias",
+        "system": "SISCONV",
         "client": "Armed Forces Procurement Agency",
         "result": "Full CAS recruitment cycle digitized, from position request to hiring, with a public portal for applicants.",
         "description": "CAS staff recruitment processes —position request, publication, application, evaluation and hiring— were handled in a scattered way, with no single applicant file and no traceability of each stage. I developed SISCONV, a system that digitizes the entire recruitment lifecycle, with a public portal for applicants and an institutional system for internal management, and that also adds an artificial intelligence layer as added value.",
-        "metaTitle": "AI-Powered CAS Recruitment System for Defense | anvynt Case Study",
+        "metaTitle": "AI-Powered CAS Recruitment System for Defense | anvynt founder's track record",
         "metaDescription": "SISCONV: the recruitment system I built for the Armed Forces Procurement Agency, with an applicant portal, selection, transparency and hiring.",
         "industria": "Public Sector — Defense",
         "resumenSolucion": "Web system that digitizes the CAS recruitment lifecycle, with a public portal, online selection and an AI layer as added value.",
@@ -307,11 +286,26 @@
         "solucion": {
           "texto": "I developed SISCONV, a system covering the full recruitment cycle: position request, recruitment call, application, virtual file, selection, notifications, transparency and hiring.",
           "capacidades": [
-            { "titulo": "Applicant Portal", "descripcion": "Browse public calls, register, apply online, keep a virtual file, file objections, see results and take the virtual exam." },
-            { "titulo": "Digital Selection", "descripcion": "Résumé review, technical evaluation and interview handled in the same flow, with a question bank for the exams." },
-            { "titulo": "Institutional Management", "descripcion": "Position requests, recruitment calls, notifications, contracts and user and area administration, with access based on each user's role." },
-            { "titulo": "Transparency and Traceability", "descripcion": "Relevant actions are recorded in a transparency log, available for audit." },
-            { "titulo": "AI Layer as Added Value", "descripcion": "AI assistance for screening applicant files, summarizing profiles against the job profile and supporting applicants, always with the final decision left to the institution." }
+            {
+              "titulo": "Applicant Portal",
+              "descripcion": "Browse public calls, register, apply online, keep a virtual file, file objections, see results and take the virtual exam."
+            },
+            {
+              "titulo": "Digital Selection",
+              "descripcion": "Résumé review, technical evaluation and interview handled in the same flow, with a question bank for the exams."
+            },
+            {
+              "titulo": "Institutional Management",
+              "descripcion": "Position requests, recruitment calls, notifications, contracts and user and area administration, with access based on each user's role."
+            },
+            {
+              "titulo": "Transparency and Traceability",
+              "descripcion": "Relevant actions are recorded in a transparency log, available for audit."
+            },
+            {
+              "titulo": "AI Layer as Added Value",
+              "descripcion": "AI assistance for screening applicant files, summarizing profiles against the job profile and supporting applicants, always with the final decision left to the institution."
+            }
           ]
         },
         "impacto": {
@@ -327,8 +321,8 @@
     ],
     "detalle": {
       "breadcrumbHome": "Home",
-      "breadcrumbCasos": "Case Studies",
-      "clienteLabel": "The Client",
+      "breadcrumbCasos": "Track record",
+      "clienteLabel": "Context",
       "enfoqueLabel": "The Approach",
       "objetivoLabel": "Objective",
       "accionesLabel": "Key Actions",
@@ -342,18 +336,39 @@
       "ctaTitle": "Have a similar challenge?",
       "ctaSubtitle": "Let's talk about how I can help you solve it.",
       "ctaButton": "Message me on WhatsApp",
-      "ctaWhatsappTemplate": "Hi, I'd like more information about how you solved the {client} case.",
-      "otrosCasosLabel": "Other Case Studies",
-      "volverLabel": "Back to Case Studies"
+      "ctaWhatsappTemplate": "Hi, I saw the {system} system and I'd like to talk about a similar challenge.",
+      "otrosCasosLabel": "Other systems",
+      "volverLabel": "Back to track record",
+      "disclaimer": "A system from the professional career of anvynt's founder. It is not an anvynt contract or client."
+    },
+    "text": "Part of my professional track record as a systems engineer. These are personal experience, not anvynt contracts or clients."
+  },
+  "ecosistema": {
+    "title": "Public sector and products for businesses",
+    "intro": "Beyond custom solutions, anvynt is preparing a line for public entities and developing in-house products for private companies. Each one shows its real status.",
+    "govtech": {
+      "title": "GovTech",
+      "text": "Modernization, interoperability, document management and analytics for municipalities and public entities, integrated with what already works.",
+      "link": "Explore GovTech"
+    },
+    "productos": {
+      "title": "Products for businesses",
+      "text": "In-house software to solve specific business problems, designed together with real companies. If one solves a problem of yours, you can request early access.",
+      "link": "See all {count} products"
     }
+  },
+  "formas": {
+    "title": "Ways of working",
+    "intro": "Fixed-scope projects. Reference prices in soles."
   },
   "planes": {
     "title": "My Service Packages",
     "cta": "Request a quote",
     "quote": {
-      "button": "Request a custom quote",
+      "button": "Get a custom quote on WhatsApp",
       "whatsappMessage": "Hi, I'd like a custom quote from anvynt."
     },
+    "currencyNote": "Prices in Peruvian soles (S/, PEN).",
     "idealParaLabel": "Ideal for:",
     "incluyeLabel": "Includes:",
     "funcionesPremiumLabel": "Premium Features:",
@@ -375,13 +390,13 @@
           "Admin panel"
         ],
         "ejemplos": "Enterprise login, user panel, security for SaaS or internal systems.",
-        "price": "From $500",
+        "price": "From S/ 1,390",
         "whatsappMessage": "Hi, I'd like a quote for anvynt's Access & Security Control Plan."
       },
       {
         "name": "Cash-on-Delivery E-commerce Catalog",
         "tag": "Commercial Package",
-        "tagline": "A manageable online store for selling products with cash-on-delivery orders, catalog management, stock, customers, and order status tracking.",
+        "tagline": "A manageable online store with cash-on-delivery orders, stock, customers, and order status.",
         "idealPara": "Businesses selling through Facebook, TikTok, Instagram, WhatsApp, or ad campaigns that need to organize their orders.",
         "incluye": [
           "Manageable catalog",
@@ -395,12 +410,7 @@
           "Manageable banners",
           "Responsive page",
           "Initial domain and deployment",
-          "Secure login",
-          "Two-factor authentication (2FA)",
-          "RBAC roles and permissions",
-          "User management",
-          "Areas, sites, or units",
-          "Access auditing"
+          "Secure admin access (login, 2FA, and roles)"
         ],
         "funcionesPremium": [
           "Quick order confirmation",
@@ -411,7 +421,7 @@
           "Customer purchase history"
         ],
         "ejemplos": "Clothing store, accessories, viral products, perfumes, cosmetics, unregulated supplements, local delivery, bazaar, gifts, or digital catalog with orders via WhatsApp.",
-        "price": "From $650",
+        "price": "From S/ 2,080",
         "whatsappMessage": "Hi, I'd like a quote for anvynt's Cash-on-Delivery E-commerce Catalog Package."
       },
       {
@@ -429,7 +439,7 @@
           "Initial cloud deployment"
         ],
         "ejemplos": "Web survey system, complex forms, internal requests, technical visits, SaaS MVP, or administrative app.",
-        "price": "From $2,500",
+        "price": "Custom quote",
         "whatsappMessage": "Hi, I'd like a quote for anvynt's MVP / Core App Plan."
       },
       {
@@ -449,19 +459,94 @@
           "Premium support"
         ],
         "ejemplos": "CAS recruitment processes, HR, Performance Management, Electronic Inbox, Municipal Revenue, inspections, or survey platforms with offline app, GPS, and field supervision.",
-        "price": "From $3,500",
+        "price": "Custom quote",
         "whatsappMessage": "Hi, I'd like a quote for anvynt's Enterprise Platform Plan."
       }
     ]
   },
   "retainer": {
-    "title": "Subscription / Retainer Model",
-    "subtitle": "Team as a Service",
-    "intro": "If you'd prefer steady development capacity instead of closed-scope projects, this is the market-standard model to ensure continuous evolution of your platform.",
-    "alcanceLabel": "Scope:",
-    "quote": {
-      "button": "Request a custom quote",
-      "whatsappMessage": "Hi, I'd like a quote for an anvynt subscription plan."
+    "eyebrow": "Team as a Service",
+    "title": "Your tech team, at the pace of your business.",
+    "intro": "Specialized engineering capacity to maintain, evolve and modernize your systems, without permanently growing your in-house team.",
+    "audienceLabel": "Best for",
+    "includesLabel": "Includes",
+    "items": [
+      {
+        "id": "support",
+        "name": "Maintenance and Support",
+        "kicker": "Operational stability",
+        "price": {
+          "amount": "S/ 1,740",
+          "period": "/ month"
+        },
+        "tagline": "Keep your systems secure, up to date and running.",
+        "audience": "Companies with systems already in operation that need stability and continuity.",
+        "benefits": [
+          "Bug fixes and incident resolution.",
+          "Security updates.",
+          "Small component adjustments.",
+          "Guaranteed response time under 24 hrs for critical incidents.",
+          "Monthly report on server status, network monitoring, and uptime."
+        ],
+        "cta": "I need support",
+        "whatsappMessage": "Hi, I'm interested in anvynt's Maintenance and Support plan, at {price} per month. I'd like to discuss the support my systems need."
+      },
+      {
+        "id": "evolution",
+        "featured": true,
+        "badge": "Recommended plan",
+        "name": "Digital Evolution",
+        "kicker": "Continuous improvement",
+        "price": {
+          "qualifier": "From",
+          "amount": "S/ 4,490",
+          "tax": "+ IGV",
+          "period": "/ month"
+        },
+        "tagline": "Your software improves while your business grows.",
+        "description": "We improve your current systems, build new features and automate processes so your company saves time, reduces errors and operates more efficiently.",
+        "audience": "Companies that already have systems and need to evolve them continuously without hiring a permanent developer.",
+        "benefits": [
+          "Monthly pool of development hours, defined with you according to your scope.",
+          "Full Stack development and new features according to agreed priorities.",
+          "Optimization of forms, processes and business rules.",
+          "Automation of repetitive tasks and integrations.",
+          "Incident fixes within the contracted scope.",
+          "Functional validation and quality assurance.",
+          "Artificial intelligence, when there is a viable use case and its implementation is approved.",
+          "Periodic planning and follow-up of deliverables."
+        ],
+        "cta": "I want to improve my system",
+        "whatsappMessage": "Hi, I'm interested in anvynt's Digital Evolution plan ({price} per month). I'd like to discuss the scope and the hours my system needs."
+      },
+      {
+        "id": "dedicated",
+        "name": "Dedicated Team",
+        "kicker": "Strategic partnership",
+        "price": {
+          "qualifier": "From",
+          "amount": "S/ 6,940",
+          "period": "/ month"
+        },
+        "tagline": "A technology partner to accelerate your company's evolution.",
+        "audience": "Companies that need broader technology support, with technical leadership and architecture.",
+        "benefits": [
+          "Assigned technical leadership and full system architecture.",
+          "Contracted development capacity according to scope.",
+          "Exclusive dedication and continuous deployment.",
+          "Direct channel on Slack/Teams and access to a Jira/Trello board."
+        ],
+        "cta": "Request a dedicated team",
+        "whatsappMessage": "Hi, I'm interested in anvynt's Dedicated Team plan ({price} per month). I'd like to discuss the technology support my company needs."
+      }
+    ],
+    "conditions": "All plans are subject to an agreed scope. The final price and the pool of hours are defined with each client based on that scope. More complex developments, infrastructure, licenses, third-party services and AI usage costs are quoted separately.",
+    "currencyNote": "Monthly prices in Peruvian soles (S/, PEN).",
+    "orientation": {
+      "title": "Not sure which plan your company needs?",
+      "text": "Tell us how your business works and which technology challenges you need to solve. We'll point you to the most suitable option.",
+      "button": "Request initial guidance",
+      "whatsappMessage": "Hi, I'd like initial guidance to choose the anvynt subscription plan that best fits my company."
     },
     "garantiasTitle": "How I work",
     "garantias": [
@@ -477,42 +562,6 @@
         "label": "Solid tech stack",
         "detail": "Robust architectures, seamless backend integrations, and dynamic frontends, ready to scale."
       }
-    ],
-    "items": [
-      {
-        "name": "Maintenance and Support",
-        "price": "$500 / month",
-        "description": "Ideal for keeping existing systems secure and up to date.",
-        "alcance": [
-          "Bug fixes, security updates, and small component adjustments.",
-          "Guaranteed response time under 24 hrs for critical incidents.",
-          "Monthly report on server status, network monitoring, and uptime."
-        ],
-        "whatsappMessage": "Hi, I'd like information about anvynt's Maintenance and Support plan."
-      },
-      {
-        "name": "Development Cell (Part-time)",
-        "price": "$1000 / month",
-        "description": "Ongoing development capacity to evolve your platform.",
-        "alcance": [
-          "Full-stack development focused on evolution.",
-          "Building new views and modular components (e.g. complex reactive forms).",
-          "Implementation of advanced validation scripts and data orchestration.",
-          "Biweekly sprint planning meetings."
-        ],
-        "whatsappMessage": "Hi, I'd like information about anvynt's Development Cell (Part-time)."
-      },
-      {
-        "name": "Dedicated Team",
-        "price": "From $2000 / month",
-        "description": "An in-house technology partner to accelerate your roadmap.",
-        "alcance": [
-          "Exclusive dedication and continuous deployment.",
-          "Assigned technical leadership and full system architecture.",
-          "Direct channel on Slack/Teams and access to a Jira/Trello board."
-        ],
-        "whatsappMessage": "Hi, I'd like information about anvynt's Dedicated Team plan."
-      }
     ]
   },
   "cierre": {
@@ -524,16 +573,29 @@
   "footer": {
     "text": "© {year} anvynt — All rights reserved.",
     "tagline": "Software & technology",
-    "location": "Peru"
+    "location": "Peru",
+    "links": [
+      {
+        "label": "Assessment",
+        "href": "diagnostico"
+      },
+      {
+        "label": "Privacy",
+        "href": "privacidad"
+      }
+    ],
+    "linesLabel": "Explore",
+    "moreLabel": "More"
   },
   "whatsapp": {
     "floatingLabel": "Message me on WhatsApp",
-    "defaultMessage": "Hi, I'd like more information about anvynt's services."
+    "defaultMessage": "Hi, I'd like more information about anvynt's services.",
+    "newTabHint": "(opens WhatsApp in a new tab)"
   },
   "notFound": {
-      "eyebrow": "Error 404",
-      "title": "This page doesn't exist",
-      "text": "The link may be broken or the page was moved.",
-      "cta": "Back to home"
+    "eyebrow": "Error 404",
+    "title": "This page doesn't exist",
+    "text": "The link may be broken or the page was moved.",
+    "cta": "Back to home"
   }
 }

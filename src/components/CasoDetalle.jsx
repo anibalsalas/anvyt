@@ -1,5 +1,8 @@
 import Link from "next/link";
-import { whatsappLink } from "@/lib/whatsapp";
+import WhatsAppCTA from "@/components/WhatsAppCTA";
+import Breadcrumb from "@/components/ui/Breadcrumb";
+import ArrowIcon from "@/components/ui/ArrowIcon";
+import { localePath } from "@/lib/routes";
 import Image from "next/image";
 
 function CheckItem({ children }) {
@@ -23,42 +26,28 @@ function CheckItem({ children }) {
 
 export default function CasoDetalle({ copy, locale, caso }) {
   const t = copy.casos.detalle;
-  const homeHref = locale === "es" ? "/" : "/en/";
-  const casosPath = `${homeHref}casos/`;
+  const homeHref = localePath(locale);
+  const trayectoriaHref = `${homeHref}#trayectoria`;
   const otrosCasos = copy.casos.items.filter((item) => item.slug !== caso.slug);
-  const ctaMessage = t.ctaWhatsappTemplate.replace("{client}", caso.client);
+  const ctaMessage = t.ctaWhatsappTemplate.replace("{system}", caso.system);
 
   return (
     <>
       <section className="relative overflow-hidden bg-ink px-4 pb-16 pt-32 sm:px-6 lg:px-8 sm:pt-36">
         <div className="pointer-events-none absolute inset-0 bg-blueprint opacity-20" />
         <div className="relative mx-auto max-w-7xl">
-          <nav aria-label={t.breadcrumbLabel} className="font-mono text-xs uppercase tracking-wide text-white/50">
-            <ol className="flex flex-wrap items-center gap-2">
-              <li>
-                <Link href={homeHref} className="transition-colors hover:text-white">
-                  {t.breadcrumbHome}
-                </Link>
-              </li>
-              <li aria-hidden="true">/</li>
-              <li>
-                <Link href={`${homeHref}#casos`} className="transition-colors hover:text-white">
-                  {t.breadcrumbCasos}
-                </Link>
-              </li>
-              <li aria-hidden="true">/</li>
-              <li className="text-white/80">{caso.client}</li>
-            </ol>
-          </nav>
+          <Breadcrumb
+            label={t.breadcrumbLabel}
+            items={[
+              { label: t.breadcrumbHome, href: homeHref },
+              { label: t.breadcrumbCasos, href: trayectoriaHref },
+              { label: caso.system },
+            ]}
+          />
 
-          <div className="mt-8 flex items-center gap-2 font-mono text-xs uppercase tracking-[0.2em] text-accent-light">
-            <span className="h-px w-4 bg-accent" />
-            {caso.client}
-          </div>
-
-          <h1 className="mt-4 max-w-4xl text-balance font-display text-3xl font-bold leading-[1.15] tracking-wide text-white sm:text-4xl">
-            {caso.result}
-          </h1>
+          <h1 className="mt-8 font-display text-4xl font-bold tracking-tight text-white sm:text-5xl">{caso.system}</h1>
+          <p className="mt-5 max-w-3xl text-pretty text-lg leading-relaxed text-white/80 sm:text-xl">{caso.result}</p>
+          <p className="mt-6 max-w-3xl border-l-2 border-brand/60 pl-4 text-sm leading-relaxed text-white/70">{t.disclaimer}</p>
         </div>
       </section>
 
@@ -178,16 +167,15 @@ export default function CasoDetalle({ copy, locale, caso }) {
         <div className="relative mx-auto max-w-2xl">
           <h2 className="font-display text-2xl font-bold tracking-wordmark text-white sm:text-3xl">{t.ctaTitle}</h2>
           <p className="mt-3 text-white/70">{t.ctaSubtitle}</p>
-          <a
-            href={whatsappLink(ctaMessage)}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-8 inline-block rounded-full bg-whatsapp px-8 py-3 text-base font-semibold text-ink transition-colors hover:bg-whatsapp/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-whatsapp"
-          >
-            {t.ctaButton}
-          </a>
+          <WhatsAppCTA
+            label={t.ctaButton}
+            message={ctaMessage}
+            hint={copy.whatsapp.newTabHint}
+            track="caso"
+            className="mt-8"
+          />
           <div className="mt-8">
-            <Link href={`${homeHref}#casos`} className="text-sm text-white/50 underline-offset-4 transition-colors hover:text-white hover:underline">
+            <Link href={trayectoriaHref} className="text-sm text-white/70 underline-offset-4 transition-colors hover:text-white hover:underline">
               {t.volverLabel}
             </Link>
           </div>
@@ -202,14 +190,14 @@ export default function CasoDetalle({ copy, locale, caso }) {
               {otrosCasos.map((item) => (
                 <Link
                   key={item.slug}
-                  href={`${casosPath}${item.slug}`}
+                  href={localePath(locale, `casos/${item.slug}`)}
                   className="group flex flex-col rounded-2xl border border-carbon/10 bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-accent-deep/30 hover:shadow-lg"
                 >
-                  <h3 className="text-lg font-semibold tracking-wide text-carbon">{item.client}</h3>
+                  <h3 className="font-display text-lg font-semibold text-carbon">{item.system}</h3>
                   <p className="mt-2 flex-1 text-sm text-carbon/70">{item.result}</p>
                   <span className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-accent-deep">
                     {copy.casos.verCasoLabel}
-                    <span aria-hidden="true" className="transition-transform group-hover:translate-x-1">→</span>
+                    <ArrowIcon className="h-4 w-4 transition-transform group-hover:translate-x-1" />
                   </span>
                 </Link>
               ))}

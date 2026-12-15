@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { getDictionary } from "@/i18n";
 
 const copy = getDictionary("es");
@@ -13,15 +14,15 @@ export default function NotFoundPage() {
     <main className="relative flex min-h-screen items-center justify-center overflow-hidden bg-ink px-4 text-center">
       <div className="pointer-events-none absolute inset-0 bg-blueprint opacity-20" />
       <div className="relative max-w-md">
-        <span className="font-mono text-xs uppercase tracking-[0.2em] text-brand">{t.eyebrow}</span>
-        <h1 className="mt-4 font-display text-3xl font-bold tracking-wordmark text-white">{t.title}</h1>
-        <p className="mt-3 text-white/70">{t.text}</p>
-        <a
+        <p className="font-mono text-sm text-brand">{t.eyebrow}</p>
+        <h1 className="mt-4 font-display text-3xl font-bold text-white">{t.title}</h1>
+        <p className="mt-3 text-white/75">{t.text}</p>
+        <Link
           href="/"
-          className="mt-8 inline-block rounded-full bg-whatsapp px-8 py-3 font-semibold text-ink transition-colors hover:bg-whatsapp/90"
+          className="mt-8 inline-flex min-h-12 items-center rounded-full border border-white/30 px-8 py-3 font-semibold text-white transition-colors hover:border-brand hover:text-brand"
         >
           {t.cta}
-        </a>
+        </Link>
       </div>
     </main>
   );

@@ -1,37 +1,35 @@
 import Link from "next/link";
+import Section from "@/components/ui/Section";
+import SectionHeader from "@/components/ui/SectionHeader";
+import ArrowIcon from "@/components/ui/ArrowIcon";
+import { localePath } from "@/lib/routes";
 
+/**
+ * Trayectoria del fundador. Sin nombres de institución en la portada: el detalle vive en la página
+ * de cada sistema. Son experiencia profesional, no contratos de anvynt (lo dice `casos.text`).
+ */
 export default function Casos({ copy, locale }) {
-  const casosPath = locale === "es" ? "/casos/" : "/en/casos/";
-
+  const c = copy.casos;
   return (
-    <section id="casos" className="bg-white px-4 py-24 sm:px-6 lg:px-8">
-      <div className="mx-auto max-w-7xl">
-        <div className="mb-12 max-w-xl">
-          <h2 className="font-display text-3xl font-bold tracking-wordmark text-carbon sm:text-4xl">
-            {copy.casos.title}
-          </h2>
-        </div>
-        <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
-          {copy.casos.items.map((caso, index) => (
+    <Section id="trayectoria" tone="mist" labelledBy="trayectoria-title">
+      <SectionHeader id="trayectoria-title" title={c.title} intro={c.text} />
+      <ul className="mt-12 grid gap-6 lg:grid-cols-3">
+        {c.items.map((caso) => (
+          <li key={caso.slug}>
             <Link
-              key={caso.slug}
-              href={`${casosPath}${caso.slug}`}
-              className="group relative flex flex-col rounded-2xl border border-carbon/10 bg-white p-6 text-left shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-accent-deep/30 hover:shadow-lg"
+              href={localePath(locale, `casos/${caso.slug}`)}
+              className="group flex h-full flex-col rounded-2xl border border-carbon/10 bg-white p-6 transition-all duration-300 hover:-translate-y-1 hover:border-accent-deep/30 hover:shadow-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-deep"
             >
-              <span className="font-mono text-xs text-accent-deep">{String(index + 1).padStart(2, "0")}</span>
-              <h3 className="mt-3 text-xl font-semibold tracking-wide text-carbon">{caso.client}</h3>
-              <p className="mt-2 text-sm font-semibold text-accent-deep">{caso.result}</p>
-              <div className="mt-3 flex-1">
-                <p className="line-clamp-4 text-carbon/70">{caso.description}</p>
-              </div>
-              <span className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-accent-deep">
-                {copy.casos.verCasoLabel}
-                <span aria-hidden="true" className="transition-transform group-hover:translate-x-1">→</span>
+              <h3 className="font-display text-2xl font-bold tracking-tight text-carbon">{caso.system}</h3>
+              <p className="mt-3 flex-1 leading-relaxed text-carbon/75">{caso.result}</p>
+              <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-accent-deep">
+                {c.verCasoLabel}
+                <ArrowIcon className="h-4 w-4 transition-transform group-hover:translate-x-1" />
               </span>
             </Link>
-          ))}
-        </div>
-      </div>
-    </section>
+          </li>
+        ))}
+      </ul>
+    </Section>
   );
 }

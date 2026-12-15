@@ -1,0 +1,45 @@
+{
+  "privacidad": {
+    "metaTitle": "Privacy policy | anvynt",
+    "metaDescription": "How anvynt handles the personal data of people who contact it, in accordance with Peru's Law 29733 and its regulations.",
+    "title": "Privacy policy",
+    "updated": "Last updated: December 15, 2026",
+    "sections": [
+      {
+        "title": "Who is responsible",
+        "body": ["anvynt is a Peruvian technology initiative in the process of formal registration. Until that is complete, the controller of personal data is its founder, Anival, whom you can contact via WhatsApp from this site."]
+      },
+      {
+        "title": "What data is processed",
+        "body": [
+          "This site has no forms or user accounts and does not store personal data on its servers.",
+          "When you write via WhatsApp, the data you choose to share is processed: your name, your phone number and the content of your messages.",
+          "The assessment is processed in your browser; your answers only leave your device if you choose to send them via WhatsApp."
+        ]
+      },
+      {
+        "title": "What it is used for",
+        "body": ["Only to answer your inquiry, prepare a proposal if you ask for one and follow up on that conversation. It is not used for advertising or sold to third parties."]
+      },
+      {
+        "title": "WhatsApp and other services",
+        "body": [
+          "WhatsApp is a Meta service, which processes data under its own privacy policy and may do so outside Peru.",
+          "If this site enables visitor analytics, it will be used to count visits and clicks in aggregate; this policy will be updated to name the provider."
+        ]
+      },
+      {
+        "title": "How long it is kept",
+        "body": ["Conversations are kept for as long as needed to handle your inquiry or any relationship that results from it. You can request their deletion at any time."]
+      },
+      {
+        "title": "Your rights",
+        "body": ["You can exercise your rights of access, rectification, cancellation and objection by writing via WhatsApp. If you believe they were not addressed, you can contact Peru's National Authority for Personal Data Protection (Autoridad Nacional de Protección de Datos Personales)."]
+      },
+      {
+        "title": "Legal framework",
+        "body": ["Ley N.° 29733, Ley de Protección de Datos Personales (Law No. 29733, Personal Data Protection Law), and its regulations approved by Decreto Supremo N.° 016-2024-JUS (Supreme Decree No. 016-2024-JUS)."]
+      }
+    ]
+  }
+}

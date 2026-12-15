@@ -6,9 +6,15 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "check:i18n": "node scripts/check-i18n.js",
+    "check:content": "node scripts/check-content.js",
+    "test": "node --test src/lib/diagnostico.test.mjs",
+    "check": "npm run lint && npm run check:i18n && npm test && npm run build && npm run check:content"
   },
   "dependencies": {
+    "@gsap/react": "^2.1.2",
+    "gsap": "^3.15.1",
     "next": "14.2.35",
     "react": "^18",
     "react-dom": "^18"

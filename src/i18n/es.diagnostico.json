@@ -1,0 +1,103 @@
+{
+  "diagnostico": {
+    "metaTitle": "Diagnóstico gratuito: ¿qué puedes automatizar en tu empresa? | anvynt",
+    "metaDescription": "Responde 6 preguntas y descubre qué procesos de tu empresa podrían digitalizarse o automatizarse. Sin registro y sin datos personales.",
+    "title": "¿Qué puedes mejorar en tu organización?",
+    "intro": "Seis preguntas, menos de dos minutos. Sin registro y sin datos personales: tus respuestas no se guardan en ningún servidor.",
+    "stepLabel": "Pregunta {current} de {total}",
+    "multiHint": "Puedes elegir varias.",
+    "next": "Siguiente",
+    "back": "Anterior",
+    "seeResult": "Ver resultado",
+    "restart": "Empezar de nuevo",
+    "required": "Elige al menos una opción para continuar.",
+    "questions": [
+      {
+        "id": "sector",
+        "type": "single",
+        "title": "¿Qué tipo de organización es?",
+        "options": [
+          { "value": "business", "label": "Empresa privada" },
+          { "value": "startup", "label": "Emprendimiento o negocio pequeño" },
+          { "value": "public", "label": "Entidad pública" }
+        ]
+      },
+      {
+        "id": "size",
+        "type": "single",
+        "title": "¿Cuántas personas trabajan en ella?",
+        "options": [
+          { "value": "s1", "label": "1 a 10" },
+          { "value": "s2", "label": "11 a 50" },
+          { "value": "s3", "label": "51 a 200" },
+          { "value": "s4", "label": "Más de 200" }
+        ]
+      },
+      {
+        "id": "tools",
+        "type": "multi",
+        "title": "¿Con qué herramientas trabajan hoy?",
+        "options": [
+          { "value": "excel", "label": "Excel u hojas de cálculo" },
+          { "value": "whatsapp", "label": "WhatsApp para ventas o coordinación" },
+          { "value": "erp", "label": "Sistema contable o ERP" },
+          { "value": "custom", "label": "Un sistema propio" },
+          { "value": "paper", "label": "Papel o archivos sueltos" }
+        ]
+      },
+      {
+        "id": "pains",
+        "type": "multi",
+        "title": "¿Qué les quita más tiempo o les preocupa?",
+        "options": [
+          { "value": "quotes", "label": "Armar cotizaciones" },
+          { "value": "orders", "label": "Recibir y ordenar pedidos" },
+          { "value": "collections", "label": "Cobrar a tiempo" },
+          { "value": "documents", "label": "Revisar documentos" },
+          { "value": "reports", "label": "Preparar reportes" },
+          { "value": "customers", "label": "Responder a clientes" },
+          { "value": "integration", "label": "Sistemas que no se comunican" }
+        ]
+      },
+      {
+        "id": "visibility",
+        "type": "single",
+        "title": "¿Puedes ver tus indicadores clave sin pedir un reporte?",
+        "options": [
+          { "value": "yes", "label": "Sí, cuando quiero" },
+          { "value": "partial", "label": "Algunos, con esfuerzo" },
+          { "value": "no", "label": "No" }
+        ]
+      },
+      {
+        "id": "repetitive",
+        "type": "single",
+        "title": "A la semana, ¿cuántas horas estimas que se van en tareas repetitivas?",
+        "options": [
+          { "value": "low", "label": "Menos de 5" },
+          { "value": "mid", "label": "Entre 5 y 20" },
+          { "value": "high", "label": "Más de 20" }
+        ]
+      }
+    ],
+    "result": {
+      "title": "Tu resultado",
+      "levelLabel": "Nivel orientativo de digitalización",
+      "levels": {
+        "initial": { "title": "Inicial", "text": "Buena parte del trabajo depende de procesos manuales. Hay margen para mejorar con pasos pequeños y concretos." },
+        "intermediate": { "title": "Intermedio", "text": "Ya cuentas con herramientas, pero hay procesos que podrían conectarse o automatizarse." },
+        "advanced": { "title": "Avanzado", "text": "Tu base digital es sólida; las oportunidades están en integrar, automatizar y aprovechar mejor tus datos." }
+      },
+      "opportunitiesLabel": "Oportunidades que vale la pena revisar",
+      "productsLabel": "Productos relacionados",
+      "noOpportunities": "Con tus respuestas no aparece una oportunidad clara. Cuéntame tu caso y lo revisamos.",
+      "publicNote": "Para entidades públicas, la línea GovTech está en preparación y por ahora atiende solicitudes de información.",
+      "publicLink": "Ver anvynt GovTech",
+      "disclaimer": "Este resultado es orientativo y se basa solo en tus respuestas. No reemplaza un diagnóstico especializado.",
+      "cta": "Enviar mi resultado por WhatsApp",
+      "ctaHint": "Se abrirá WhatsApp con un resumen de tus respuestas para que me lo envíes. Puedes editarlo antes.",
+      "messageIntro": "Hola, hice el diagnóstico de anvynt. Mis respuestas:",
+      "messageLevel": "Nivel orientativo"
+    }
+  }
+}

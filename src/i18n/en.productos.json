@@ -1,0 +1,190 @@
+{
+  "productos": {
+    "metaTitle": "anvynt products: specialized AI software for businesses | anvynt",
+    "metaDescription": "In-house products under evaluation for quotes, documents, collections, orders and business control. See their actual status and request early access.",
+    "title": "Intelligent solutions. Specialized products.",
+    "intro": "anvynt develops its own products that solve a specific problem, integrate with what you already use and grow with you. Each product shows its actual status.",
+    "honesty": "No product is available yet. anvynt is validating which ones to build first with real businesses: if one of them solves a problem you have, request early access.",
+    "statusLabel": "Status",
+    "statuses": {
+      "available": "Available",
+      "in-development": "In development",
+      "early-access": "Early access",
+      "evaluation": "Under evaluation"
+    },
+    "problemLabel": "Problem it solves",
+    "capabilitiesLabel": "Planned capabilities",
+    "capabilitiesNote": "Capabilities in design; they may change based on validation with customers.",
+    "aiLabel": "Planned use of AI",
+    "forLabel": "Designed for",
+    "solutionsLabel": "Related solutions",
+    "detailLink": "View product",
+    "earlyAccessCta": "Request early access",
+    "earlyAccessText": "Message me on WhatsApp and I'll let you know when there's a version to try. Your interest also helps decide which product gets built first.",
+    "earlyAccessMessage": "Hi, I'm interested in early access to {product}. My company and case:",
+    "backLink": "All products",
+    "breadcrumbHome": "Home",
+    "breadcrumbLabel": "Breadcrumb",
+    "items": [
+      {
+        "slug": "quote",
+        "name": "anvynt Quote",
+        "status": "evaluation",
+        "tagline": "Quotes in minutes, with follow-up.",
+        "problem": "Putting quotes together by hand takes time and, once they are sent, nobody follows up.",
+        "capabilities": [
+          "Assisted quote generation",
+          "Reading customer requests and documents",
+          "Prices from your approved price list",
+          "Proposal tracking and alerts"
+        ],
+        "ai": "It interprets the request and proposes the products; the price comes from your list and the approval from you.",
+        "for": "Distributors, importers and businesses that send quotes every day.",
+        "solutions": [
+          "vender-mas"
+        ],
+        "featured": true
+      },
+      {
+        "slug": "docs",
+        "name": "anvynt Docs",
+        "status": "evaluation",
+        "tagline": "Less manual work when reviewing documents.",
+        "problem": "Reviewing invoices, delivery notes, contracts or forms one by one takes hours and leads to errors.",
+        "capabilities": [
+          "Document reading (OCR)",
+          "Structured data extraction",
+          "Field classification and validation",
+          "Integration with your systems"
+        ],
+        "ai": "It reads and extracts; rules validate and you review unclear cases.",
+        "for": "Administrative, accounting and operations teams.",
+        "solutions": [
+          "ahorrar-tiempo"
+        ],
+        "featured": true
+      },
+      {
+        "slug": "commerce",
+        "name": "anvynt Commerce",
+        "status": "evaluation",
+        "tagline": "A new way to receive orders.",
+        "problem": "Orders arrive through several channels and the catalog is never up to date.",
+        "capabilities": [
+          "Manageable catalog: products, categories and data sheets",
+          "Order cart integrated with WhatsApp",
+          "PDF quote generation",
+          "Salespeople and customer management",
+          "Prices that differ by customer type",
+          "Order tracking",
+          "Commercial indicators dashboard",
+          "Access control, auditing and multi-company security"
+        ],
+        "ai": "An AI assistant answers questions about your catalog using only authorized information.",
+        "for": "Distributors, wholesalers and agricultural businesses.",
+        "solutions": [
+          "vender-mas",
+          "atender-mejor"
+        ],
+        "featured": true
+      },
+      {
+        "slug": "collect",
+        "name": "anvynt Collect",
+        "status": "evaluation",
+        "tagline": "Control of money still to be collected.",
+        "problem": "Receivables are tracked in spreadsheets and due dates are noticed too late.",
+        "capabilities": [
+          "Due date control",
+          "Scheduled reminders",
+          "Overdue account reports",
+          "Rule-based prioritization"
+        ],
+        "ai": "It summarizes your receivables and drafts reminders; priority follows your rules.",
+        "for": "Businesses that sell on credit.",
+        "solutions": [
+          "mejorar-cobranzas"
+        ],
+        "featured": false
+      },
+      {
+        "slug": "compliance",
+        "name": "anvynt Compliance",
+        "status": "evaluation",
+        "tagline": "No expiration date catches you by surprise.",
+        "problem": "Contracts, certifications and obligations expire without anyone noticing in time.",
+        "capabilities": [
+          "Contract and certification registry",
+          "Expiration alerts",
+          "Extraction of dates and obligations",
+          "Search across your documents"
+        ],
+        "ai": "It finds dates and obligations in documents and proposes them for your confirmation.",
+        "for": "Businesses with contracts, licenses or certifications to renew.",
+        "solutions": [
+          "modernizar-procesos"
+        ],
+        "featured": false
+      },
+      {
+        "slug": "agents",
+        "name": "anvynt Agents",
+        "status": "evaluation",
+        "tagline": "Repetitive tasks that handle themselves, under control.",
+        "problem": "Answering inquiries, classifying requests and moving information between tools keeps your team busy all day.",
+        "capabilities": [
+          "Sales support",
+          "Request classification",
+          "Controlled task execution",
+          "Human approval at every sensitive step"
+        ],
+        "ai": "It carries out bounded tasks with limited permissions; anything sensitive always goes through a person.",
+        "for": "Sales and administrative teams.",
+        "solutions": [
+          "ahorrar-tiempo",
+          "atender-mejor"
+        ],
+        "featured": false
+      },
+      {
+        "slug": "control",
+        "name": "anvynt Control",
+        "status": "evaluation",
+        "tagline": "Your business, visible from anywhere.",
+        "problem": "To know how the business is doing, you have to ask for reports or be at the office.",
+        "capabilities": [
+          "Information consolidation",
+          "Indicators and alerts",
+          "Automatic reports",
+          "Questions about your data"
+        ],
+        "ai": "It answers questions about your authorized data and flags anything out of the ordinary.",
+        "for": "Owners and managers who oversee remotely.",
+        "solutions": [
+          "controlar-mi-negocio"
+        ],
+        "featured": false
+      },
+      {
+        "slug": "analytics",
+        "name": "anvynt Analytics",
+        "status": "evaluation",
+        "tagline": "Decisions backed by information.",
+        "problem": "The information exists, but it is scattered and nobody has time to analyze it.",
+        "capabilities": [
+          "Dashboards and indicators",
+          "Executive reports",
+          "Trend analysis",
+          "Management summaries"
+        ],
+        "ai": "It summarizes trends in plain language; forecasts only when there is enough data.",
+        "for": "Management and planning teams.",
+        "solutions": [
+          "controlar-mi-negocio",
+          "modernizar-procesos"
+        ],
+        "featured": false
+      }
+    ]
+  }
+}

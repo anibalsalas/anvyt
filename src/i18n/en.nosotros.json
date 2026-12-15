@@ -1,0 +1,43 @@
+{
+  "nosotrosPage": {
+    "metaTitle": "About: software engineering with a business mindset | anvynt",
+    "metaDescription": "anvynt is a Peruvian software engineering, AI and automation initiative founded by Anival, a systems engineer with experience in enterprise and public sector software.",
+    "title": "Software engineering with a business mindset.",
+    "intro": "anvynt is a Peruvian technology initiative, in the process of formal registration, that combines software engineering, artificial intelligence and process knowledge to solve real problems for businesses and organizations.",
+    "founder": {
+      "title": "Who's behind it",
+      "name": "Anival",
+      "role": "Founder · Systems engineer",
+      "bio": [
+        "I'm a systems engineer and I build enterprise software: architecture, databases, application security, integrations and automation.",
+        "A large part of my career has been spent building administrative systems for the public sector. That's where I learned to work with regulations, traceability and users who can't afford for the system to fail.",
+        "Today I use artificial intelligence to speed up engineering and to solve business problems, with the same principle: AI speeds things up, engineering leads."
+      ],
+      "skillsLabel": "Specialties",
+      "skills": ["Java and Spring Boot", "Angular", "Software architecture", "Databases", "Application security", "Enterprise integrations", "DevOps", "Automation", "Applied AI"],
+      "contact": "Message me"
+    },
+    "trajectory": {
+      "title": "Track record",
+      "text": "Systems I built during my professional career. These are personal experience, not anvynt contracts or clients.",
+      "viewLabel": "View details"
+    },
+    "principles": {
+      "title": "How I use artificial intelligence",
+      "items": [
+        { "title": "A person decides", "text": "AI prepares and suggests; the decisions that matter are made by a person." },
+        { "title": "Authorized sources", "text": "Answers are based on your information, not on made-up data." },
+        { "title": "Rules where there is certainty", "text": "Prices, calculations and permissions are handled with verifiable rules, not AI." },
+        { "title": "Your data is yours", "text": "Separated by organization, with controlled access and operation logs." },
+        { "title": "Costs in plain view", "text": "AI usage is measured and capped by design." }
+      ]
+    },
+    "hiring": {
+      "title": "Ways to hire",
+      "items": [
+        { "title": "Individual service", "text": "For specific needs, invoiced as independent professional services (recibo por honorarios)." },
+        { "title": "Dedicated team", "text": "If the project calls for it, a team joins under my technical leadership." }
+      ]
+    }
+  }
+}

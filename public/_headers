@@ -1,0 +1,11 @@
+# Cabeceras de seguridad para Cloudflare Pages (se copia a out/_headers en el build).
+# Si el hosting no es Cloudflare Pages, este archivo se ignora: configurar lo mismo en el proveedor.
+# HSTS sin "preload" a propósito: la lista de preload es difícil de revertir; evaluarlo después.
+# script-src necesita 'unsafe-inline': el export estático de Next incrusta scripts de hidratación.
+/*
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()
+  X-Frame-Options: DENY
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests

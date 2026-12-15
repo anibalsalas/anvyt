@@ -1,74 +1,52 @@
-import QuoteCTA from "@/components/QuoteCTA";
+import WhatsAppCTA from "@/components/WhatsAppCTA";
+import PlanTier from "@/components/retainer/PlanTier";
+import Section from "@/components/ui/Section";
 
+/**
+ * Suscripción de servicios profesionales (Team as a Service): tres niveles comparables, orientación
+ * inicial y condiciones. Los datos salen de copy.retainer; los mensajes de WhatsApp, de lib/retainer.js.
+ */
 export default function Retainer({ copy }) {
+  const r = copy.retainer;
+  const hint = copy.whatsapp.newTabHint;
+
   return (
-    <section id="retainer" className="bg-white px-4 py-24 sm:px-6 lg:px-8">
-      <div className="mx-auto max-w-7xl">
-        <div className="mb-12 max-w-2xl">
-          <h2 className="font-display text-3xl font-bold tracking-wordmark text-carbon sm:text-4xl">
-            {copy.retainer.title}
-          </h2>
-          <p className="mt-1 font-mono text-sm uppercase tracking-[0.15em] text-accent-deep">
-            {copy.retainer.subtitle}
-          </p>
-          <p className="mt-4 text-carbon/70">{copy.retainer.intro}</p>
-        </div>
+    <Section id="retainer" tone="mist" labelledBy="retainer-title">
+      <div className="mx-auto max-w-2xl text-center">
+        <p className="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-accent-deep">{r.eyebrow}</p>
+        <h2 id="retainer-title" className="mt-3 text-balance font-display text-3xl font-bold tracking-tight text-carbon sm:text-4xl">
+          {r.title}
+        </h2>
+        <p className="mt-4 text-pretty text-lg leading-relaxed text-carbon/75">{r.intro}</p>
+      </div>
 
-        <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
-          {copy.retainer.items.map((plan, i) => {
-            const featured = i === 1;
-            return (
-              <div
-                key={plan.name}
-                className={`relative flex flex-col justify-between rounded-2xl border p-6 text-left transition-all duration-300 ${
-                  featured
-                    ? "border-accent bg-white shadow-xl shadow-accent/10 lg:-translate-y-3"
-                    : "border-carbon/10 bg-white shadow-sm hover:-translate-y-1 hover:border-accent-deep/30 hover:shadow-lg"
-                }`}
-              >
-                <div>
-                  <div className="flex min-h-[3.5rem] flex-col items-center justify-center text-center">
-                    <h3 className="text-balance text-xl font-bold uppercase tracking-wide text-carbon">{plan.name}</h3>
-                  </div>
-                  <p className="mt-3 font-mono text-2xl font-bold text-accent-deep">{plan.price}</p>
-                  <p className="mt-3 text-carbon/70">{plan.description}</p>
+      <ul className="mt-14 grid grid-cols-1 gap-x-6 gap-y-10 lg:grid-cols-3 lg:grid-rows-[auto_auto_1fr_auto] lg:gap-y-0">
+        {r.items.map((plan) => (
+          <PlanTier key={plan.id} plan={plan} labels={r} hint={hint} />
+        ))}
+      </ul>
 
-                  <div className="mt-5 border-t border-carbon/10 pt-5">
-                    <p className="font-mono text-xs uppercase tracking-[0.15em] text-accent-deep">
-                      {copy.retainer.alcanceLabel}
-                    </p>
-                    <ul className="mt-2 space-y-1.5">
-                      {plan.alcance.map((item) => (
-                        <li key={item} className="flex gap-2.5 text-sm text-carbon/70">
-                          <span className="mt-[7px] h-1 w-1 shrink-0 rounded-full bg-accent-deep" />
-                          {item}
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                </div>
+      <p className="mx-auto mt-8 max-w-3xl text-center text-sm leading-relaxed text-carbon/70">
+        {r.conditions} {r.currencyNote}
+      </p>
 
-              </div>
-            );
-          })}
-        </div>
+      <div className="mx-auto mt-8 flex max-w-3xl flex-col items-center gap-4 rounded-2xl border border-carbon/10 bg-white px-6 py-8 text-center sm:px-10">
+        <h3 className="font-display text-xl font-bold text-carbon">{r.orientation.title}</h3>
+        <p className="max-w-xl text-pretty text-carbon/75">{r.orientation.text}</p>
+        <WhatsAppCTA tone="light" label={r.orientation.button} message={r.orientation.whatsappMessage} hint={hint} track="retainer-orientacion" className="mt-2" />
+      </div>
 
-        <QuoteCTA copy={copy.retainer.quote} />
-
-        <div className="mt-16 border-t border-carbon/10 pt-10">
-          <p className="font-mono text-xs uppercase tracking-[0.2em] text-accent-deep">
-            {copy.retainer.garantiasTitle}
-          </p>
-          <div className="mt-6 grid grid-cols-1 gap-8 sm:grid-cols-3">
-            {copy.retainer.garantias.map((item) => (
-              <div key={item.label}>
-                <h4 className="font-semibold text-carbon">{item.label}</h4>
-                <p className="mt-2 text-sm text-carbon/70">{item.detail}</p>
-              </div>
-            ))}
-          </div>
+      <div className="mt-16 border-t border-carbon/10 pt-10">
+        <h3 className="font-display text-xl font-bold text-carbon">{r.garantiasTitle}</h3>
+        <div className="mt-6 grid grid-cols-1 gap-8 sm:grid-cols-3">
+          {r.garantias.map((item) => (
+            <div key={item.label}>
+              <h4 className="font-display font-semibold text-carbon">{item.label}</h4>
+              <p className="mt-2 text-sm text-carbon/70">{item.detail}</p>
+            </div>
+          ))}
         </div>
       </div>
-    </section>
+    </Section>
   );
 }

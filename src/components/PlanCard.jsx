@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import { whatsappLink } from "@/lib/whatsapp";
+import WhatsAppCTA from "@/components/WhatsAppCTA";
 
 function BulletList({ items }) {
   return (
@@ -119,14 +119,13 @@ function PlanModal({ plan, labels, titleId, onClose }) {
         </div>
 
         <div className="border-t border-white/10 p-6">
-          <a
-            href={whatsappLink(plan.whatsappMessage)}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex w-full items-center justify-center rounded-full bg-whatsapp px-5 py-3 text-sm font-semibold text-ink transition-colors hover:bg-whatsapp/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-whatsapp"
-          >
-            {labels.cta}
-          </a>
+          <WhatsAppCTA
+            label={labels.cta}
+            message={plan.whatsappMessage}
+            hint={labels.newTabHint}
+            track="plan-modal"
+            className="w-full"
+          />
         </div>
       </div>
     </div>,

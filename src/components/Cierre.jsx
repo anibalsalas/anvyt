@@ -1,5 +1,4 @@
-import { whatsappLink } from "@/lib/whatsapp";
-import WhatsAppIcon from "@/components/WhatsAppIcon";
+import WhatsAppCTA from "@/components/WhatsAppCTA";
 
 /** Cierre de la home: misma atmósfera que el hero, una sola acción. */
 export default function Cierre({ copy }) {
@@ -17,15 +16,7 @@ export default function Cierre({ copy }) {
           </h2>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/75">{c.text}</p>
 
-          <a
-            href={whatsappLink(c.whatsappMessage)}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-10 inline-flex min-h-12 items-center gap-3 rounded-full bg-whatsapp px-7 py-3.5 text-base font-semibold text-ink transition-colors duration-200 hover:bg-[#4be08a] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
-          >
-            <WhatsAppIcon className="h-5 w-5" />
-            {c.cta}
-          </a>
+          <WhatsAppCTA size="lg" label={c.cta} message={c.whatsappMessage} hint={copy.whatsapp.newTabHint} track="cierre" className="mt-10" />
         </div>
       </div>
     </section>

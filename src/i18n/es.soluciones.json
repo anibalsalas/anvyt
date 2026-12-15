@@ -1,0 +1,168 @@
+{
+  "soluciones": {
+    "metaTitle": "Soluciones para empresas: ventas, cobranzas, automatización y control | anvynt",
+    "metaDescription": "Software a medida y automatización con IA para vender más, cobrar mejor, ahorrar tiempo y controlar tu negocio, integrados a las herramientas que ya usas.",
+    "title": "¿Qué necesitas mejorar en tu empresa?",
+    "intro": "anvynt identifica qué procesos pueden funcionar mejor y diseña soluciones que se integran a las herramientas que tu empresa ya usa: Excel, WhatsApp, tu sistema contable o tu ERP.",
+    "selectorLabel": "Elige lo que quieres mejorar",
+    "problemLabel": "El problema",
+    "solutionLabel": "Qué hace anvynt",
+    "aiLabel": "Dónde ayuda la IA",
+    "humanLabel": "Qué sigue en tus manos",
+    "benefitsLabel": "Qué deberías notar",
+    "benefitsNote": "Son beneficios esperados que se validan en cada caso, no resultados garantizados.",
+    "productsLabel": "Productos relacionados",
+    "detailLink": "Ver la solución completa",
+    "ctaTitle": "Cuéntame tu caso",
+    "ctaText": "Describe en un par de líneas qué quieres mejorar. Te respondo por WhatsApp y vemos si tiene sentido empezar.",
+    "diagnosticoLink": "¿No sabes por dónde empezar? Haz el diagnóstico",
+    "breadcrumbHome": "Inicio",
+    "breadcrumbLabel": "Ruta de navegación",
+    "items": [
+      {
+        "slug": "vender-mas",
+        "title": "Quiero vender más",
+        "summary": "Cotizaciones, seguimiento comercial y gestión de pedidos.",
+        "problem": "Las cotizaciones se arman a mano, los pedidos llegan por varios canales y nadie sabe con certeza qué clientes están esperando una respuesta.",
+        "solution": "Un flujo comercial ordenado: catálogo actualizado, cotizaciones que se generan en minutos, pedidos en un solo lugar y recordatorios para no perder oportunidades.",
+        "capabilities": [
+          "Automatización de cotizaciones con tus precios autorizados",
+          "Catálogo empresarial con pedidos por WhatsApp",
+          "Seguimiento de clientes y oportunidades",
+          "Gestión de pedidos y estados de venta"
+        ],
+        "ai": "Interpreta solicitudes escritas o documentos del cliente y propone una cotización, y responde consultas sobre tus productos usando tu propia información.",
+        "human": "Los precios salen de tu lista autorizada, nunca de la IA, y tú apruebas cada cotización antes de enviarla.",
+        "benefits": [
+          "Menos tiempo por cotización",
+          "Menos oportunidades olvidadas",
+          "Pedidos visibles en un solo lugar"
+        ],
+        "products": ["quote", "commerce"],
+        "metaTitle": "Automatización de cotizaciones y ventas para empresas | anvynt",
+        "metaDescription": "Cotizaciones en minutos, catálogo con pedidos por WhatsApp y seguimiento de clientes, con IA que asiste y tú apruebas.",
+        "whatsappMessage": "Hola, quiero mejorar mis ventas y cotizaciones. Mi caso:"
+      },
+      {
+        "slug": "mejorar-cobranzas",
+        "title": "Quiero mejorar mis cobranzas",
+        "summary": "Control de vencimientos y seguimiento de pagos.",
+        "problem": "El dinero por cobrar vive en hojas de cálculo, los vencimientos se notan tarde y el seguimiento depende de la memoria de alguien.",
+        "solution": "Una vista clara de lo que te deben, con alertas de vencimiento, recordatorios programados y reportes de morosidad listos para decidir.",
+        "capabilities": [
+          "Seguimiento de cuentas por cobrar",
+          "Alertas de vencimientos",
+          "Recordatorios programados",
+          "Reportes de morosidad"
+        ],
+        "ai": "Resume el estado de tu cartera en lenguaje simple y redacta borradores de recordatorio adaptados a cada cliente.",
+        "human": "La prioridad de cobro sigue reglas que tú defines, y los montos y fechas vienen de tus registros, no de la IA.",
+        "benefits": [
+          "Vencimientos detectados a tiempo",
+          "Seguimiento ordenado y trazable",
+          "Visibilidad del dinero pendiente"
+        ],
+        "products": ["collect"],
+        "metaTitle": "Software de cobranzas y cuentas por cobrar | anvynt",
+        "metaDescription": "Controla vencimientos, programa recordatorios y obtén reportes de morosidad, integrado a tus registros actuales.",
+        "whatsappMessage": "Hola, quiero ordenar mis cobranzas. Mi caso:"
+      },
+      {
+        "slug": "ahorrar-tiempo",
+        "title": "Quiero ahorrar tiempo",
+        "summary": "Automatización de tareas y procesos repetitivos.",
+        "problem": "Tu equipo copia datos entre archivos, revisa documentos uno por uno y arma los mismos reportes cada semana.",
+        "solution": "Automatizaciones que hacen el trabajo repetitivo: leer documentos, mover datos entre sistemas y generar reportes sin intervención manual.",
+        "capabilities": [
+          "Automatización de tareas administrativas",
+          "Procesamiento inteligente de documentos",
+          "Extracción de datos de facturas, guías o formularios",
+          "Generación asistida de reportes"
+        ],
+        "ai": "Lee documentos y extrae los datos que necesitas, y clasifica solicitudes para que lleguen a la persona correcta.",
+        "human": "Los datos extraídos se validan con reglas y tú revisas los casos dudosos antes de que entren a tus sistemas.",
+        "benefits": [
+          "Menos horas en tareas repetitivas",
+          "Menos errores de digitación",
+          "Más tiempo para el trabajo que sí requiere criterio"
+        ],
+        "products": ["docs", "agents"],
+        "metaTitle": "Automatización de procesos y documentos con IA | anvynt",
+        "metaDescription": "Automatiza tareas administrativas, procesa documentos y genera reportes, con validación humana en los casos críticos.",
+        "whatsappMessage": "Hola, quiero automatizar tareas repetitivas. Mi caso:"
+      },
+      {
+        "slug": "controlar-mi-negocio",
+        "title": "Quiero controlar mi negocio desde cualquier lugar",
+        "summary": "Información centralizada e indicadores empresariales.",
+        "problem": "Para saber cómo va el negocio tienes que pedir reportes, juntar archivos o estar físicamente en la oficina.",
+        "solution": "Tableros con tus indicadores clave, alertas cuando algo se sale de lo normal y reportes que llegan solos.",
+        "capabilities": [
+          "Dashboards empresariales",
+          "Alertas operativas",
+          "Reportes automatizados",
+          "Seguimiento de indicadores"
+        ],
+        "ai": "Responde preguntas sobre tus datos autorizados en lenguaje natural y señala valores fuera de lo habitual para que los revises.",
+        "human": "Las cifras vienen de tus sistemas; la IA explica y señala, pero las decisiones son tuyas.",
+        "benefits": [
+          "Visibilidad del negocio sin pedir reportes",
+          "Problemas detectados antes",
+          "Decisiones con información actual"
+        ],
+        "products": ["control", "analytics"],
+        "metaTitle": "Dashboards y control empresarial remoto | anvynt",
+        "metaDescription": "Indicadores, alertas y reportes automatizados para supervisar tu negocio desde cualquier lugar.",
+        "whatsappMessage": "Hola, quiero tener control de mi negocio a distancia. Mi caso:"
+      },
+      {
+        "slug": "atender-mejor",
+        "title": "Quiero atender mejor a mis clientes",
+        "summary": "Asistentes inteligentes y atención automatizada.",
+        "problem": "Las consultas se acumulan, las respuestas tardan y fuera del horario nadie atiende.",
+        "solution": "Atención que responde las preguntas frecuentes al momento, registra a cada interesado y deriva a una persona cuando hace falta.",
+        "capabilities": [
+          "Asistente comercial sobre tu información",
+          "Gestión de consultas e interesados",
+          "Integración con tus canales comerciales",
+          "Derivación a personal humano"
+        ],
+        "ai": "Responde con base en tu catálogo, tus políticas y tus documentos, incluso fuera del horario de atención.",
+        "human": "Precios especiales, reclamos y decisiones sensibles pasan siempre a una persona de tu equipo.",
+        "benefits": [
+          "Respuestas más rápidas",
+          "Interesados registrados, no perdidos",
+          "Tu equipo atiende lo que requiere criterio"
+        ],
+        "products": ["agents", "commerce"],
+        "metaTitle": "Atención comercial con asistentes de IA | anvynt",
+        "metaDescription": "Asistentes que responden con tu información, registran interesados y derivan a tu equipo cuando hace falta.",
+        "whatsappMessage": "Hola, quiero mejorar la atención a mis clientes. Mi caso:"
+      },
+      {
+        "slug": "modernizar-procesos",
+        "title": "Quiero modernizar mis procesos",
+        "summary": "Integraciones y microsistemas especializados.",
+        "problem": "Tienes un sistema que ya no alcanza, procesos que dependen de Excel o herramientas que no se hablan entre sí.",
+        "solution": "Microsistemas que resuelven un proceso concreto, integraciones con tu ERP o tu sistema actual y modernización por etapas, sin apagar lo que funciona.",
+        "capabilities": [
+          "Microsistemas para procesos específicos",
+          "Integraciones con ERP y sistemas existentes",
+          "Automatización de Excel y procesos manuales",
+          "Modernización de aplicaciones por etapas"
+        ],
+        "ai": "Acelera el análisis de sistemas existentes y la construcción de las nuevas piezas, siempre con revisión de ingeniería.",
+        "human": "La arquitectura, la seguridad y cada cambio en producción pasan por revisión técnica y por tu aprobación.",
+        "benefits": [
+          "Procesos sin depender de archivos sueltos",
+          "Sistemas que se comunican entre sí",
+          "Una base preparada para crecer"
+        ],
+        "products": ["compliance", "analytics"],
+        "metaTitle": "Modernización de sistemas e integraciones empresariales | anvynt",
+        "metaDescription": "Microsistemas, integraciones con tu ERP y modernización por etapas, sin reemplazar lo que ya funciona.",
+        "whatsappMessage": "Hola, quiero modernizar un proceso o sistema. Mi caso:"
+      }
+    ]
+  }
+}

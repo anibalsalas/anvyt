@@ -3,19 +3,22 @@ module.exports = {
   content: [
     "./src/components/**/*.{js,jsx}",
     "./src/app/**/*.{js,jsx}",
+    "./src/views/**/*.{js,jsx}",
   ],
   theme: {
     extend: {
       colors: {
-        carbon: "#24272C",
-        ink: "#14171B",
-        accent: "#00d7da",
-        brand: "#00D8DE",
-        navy: "#020B1A",
-        "accent-deep": "#007477",
-        "accent-light": "#8FCBFF",
-        mist: "#F2F3F5",
-        whatsapp: "#25D366",
+        // Tokens en src/app/globals.css (:root). Cambiar el color allí, no aquí.
+        carbon: "rgb(var(--color-carbon) / <alpha-value>)",
+        ink: "rgb(var(--color-ink) / <alpha-value>)",
+        accent: "rgb(var(--color-accent) / <alpha-value>)",
+        brand: "rgb(var(--color-brand) / <alpha-value>)",
+        navy: "rgb(var(--color-navy) / <alpha-value>)",
+        "accent-deep": "rgb(var(--color-accent-deep) / <alpha-value>)",
+        "accent-light": "rgb(var(--color-accent-light) / <alpha-value>)",
+        mist: "rgb(var(--color-mist) / <alpha-value>)",
+        whatsapp: "rgb(var(--color-whatsapp) / <alpha-value>)",
+        "whatsapp-hover": "rgb(var(--color-whatsapp-hover) / <alpha-value>)",
       },
       fontFamily: {
         display: ["var(--font-figtree)", "sans-serif"],

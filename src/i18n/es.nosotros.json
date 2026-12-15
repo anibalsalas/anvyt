@@ -1,0 +1,43 @@
+{
+  "nosotrosPage": {
+    "metaTitle": "Nosotros: ingeniería de software con visión de negocio | anvynt",
+    "metaDescription": "anvynt es una iniciativa peruana de ingeniería de software, IA y automatización fundada por Anival, ingeniero de sistemas con trayectoria en software empresarial y sector público.",
+    "title": "Ingeniería de software con visión de negocio.",
+    "intro": "anvynt es una iniciativa tecnológica peruana, en proceso de formalización, que combina ingeniería de software, inteligencia artificial y conocimiento de procesos para resolver problemas reales de empresas y organizaciones.",
+    "founder": {
+      "title": "Quién está detrás",
+      "name": "Anival",
+      "role": "Fundador · Ingeniero de sistemas",
+      "bio": [
+        "Soy ingeniero de sistemas y desarrollo software empresarial: arquitectura, bases de datos, seguridad de aplicaciones, integraciones y automatización.",
+        "Buena parte de mi trayectoria ha sido construyendo sistemas administrativos para el sector público. Ahí aprendí a trabajar con normativa, trazabilidad y usuarios que no pueden darse el lujo de que el sistema falle.",
+        "Hoy uso la inteligencia artificial para acelerar la ingeniería y para resolver problemas de negocio, con el mismo criterio: la IA acelera, la ingeniería dirige."
+      ],
+      "skillsLabel": "Especialidades",
+      "skills": ["Java y Spring Boot", "Angular", "Arquitectura de software", "Bases de datos", "Seguridad de aplicaciones", "Integraciones empresariales", "DevOps", "Automatización", "IA aplicada"],
+      "contact": "Escríbeme"
+    },
+    "trajectory": {
+      "title": "Trayectoria",
+      "text": "Sistemas que desarrollé en mi trayectoria profesional. Son experiencias personales, no contratos ni clientes de anvynt.",
+      "viewLabel": "Ver detalle"
+    },
+    "principles": {
+      "title": "Cómo uso la inteligencia artificial",
+      "items": [
+        { "title": "La persona decide", "text": "La IA prepara y sugiere; las decisiones que importan las toma una persona." },
+        { "title": "Fuentes autorizadas", "text": "Las respuestas se basan en tu información, no en datos inventados." },
+        { "title": "Reglas donde hay certeza", "text": "Precios, cálculos y permisos se resuelven con reglas verificables, no con IA." },
+        { "title": "Tus datos son tuyos", "text": "Separados por organización, con acceso controlado y registro de operaciones." },
+        { "title": "Costos a la vista", "text": "El consumo de IA se mide y se limita desde el diseño." }
+      ]
+    },
+    "hiring": {
+      "title": "Formas de contratación",
+      "items": [
+        { "title": "Servicio individual", "text": "Para necesidades puntuales, con emisión de recibo por honorarios." },
+        { "title": "Equipo dedicado", "text": "Si el proyecto lo requiere, se suma un equipo bajo mi liderazgo técnico." }
+      ]
+    }
+  }
+}

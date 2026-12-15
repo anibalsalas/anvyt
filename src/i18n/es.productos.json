@@ -1,0 +1,190 @@
+{
+  "productos": {
+    "metaTitle": "Productos anvynt: software especializado con IA para empresas | anvynt",
+    "metaDescription": "Productos propios en evaluación para cotizaciones, documentos, cobranzas, pedidos y control empresarial. Conoce su estado real y solicita acceso anticipado.",
+    "title": "Soluciones inteligentes. Productos especializados.",
+    "intro": "anvynt desarrolla productos propios que resuelven un problema concreto, se integran a lo que ya usas y crecen contigo. Cada producto muestra su estado real.",
+    "honesty": "Ningún producto está disponible todavía. anvynt está validando cuáles construir primero con empresas reales: si alguno resuelve un problema tuyo, solicita acceso anticipado.",
+    "statusLabel": "Estado",
+    "statuses": {
+      "available": "Disponible",
+      "in-development": "En desarrollo",
+      "early-access": "Acceso anticipado",
+      "evaluation": "En evaluación"
+    },
+    "problemLabel": "Problema que resuelve",
+    "capabilitiesLabel": "Capacidades previstas",
+    "capabilitiesNote": "Capacidades en diseño; pueden cambiar según la validación con clientes.",
+    "aiLabel": "Uso previsto de la IA",
+    "forLabel": "Pensado para",
+    "solutionsLabel": "Soluciones relacionadas",
+    "detailLink": "Ver producto",
+    "earlyAccessCta": "Solicitar acceso anticipado",
+    "earlyAccessText": "Escríbeme por WhatsApp y te aviso cuando haya una versión para probar. Tu interés también decide qué producto se construye primero.",
+    "earlyAccessMessage": "Hola, me interesa el acceso anticipado a {product}. Mi empresa y caso:",
+    "backLink": "Todos los productos",
+    "breadcrumbHome": "Inicio",
+    "breadcrumbLabel": "Ruta de navegación",
+    "items": [
+      {
+        "slug": "quote",
+        "name": "anvynt Quote",
+        "status": "evaluation",
+        "tagline": "Cotizaciones en minutos, con seguimiento.",
+        "problem": "Armar cotizaciones a mano toma tiempo y, una vez enviadas, nadie hace seguimiento.",
+        "capabilities": [
+          "Generación asistida de cotizaciones",
+          "Lectura de solicitudes y documentos del cliente",
+          "Precios desde tu lista autorizada",
+          "Seguimiento de propuestas y alertas"
+        ],
+        "ai": "Interpreta la solicitud y propone los productos; el precio lo pone tu lista y la aprobación, tú.",
+        "for": "Distribuidoras, importadoras y empresas que cotizan a diario.",
+        "solutions": [
+          "vender-mas"
+        ],
+        "featured": true
+      },
+      {
+        "slug": "docs",
+        "name": "anvynt Docs",
+        "status": "evaluation",
+        "tagline": "Menos trabajo manual al revisar documentos.",
+        "problem": "Revisar facturas, guías, contratos o formularios uno por uno consume horas y genera errores.",
+        "capabilities": [
+          "Lectura de documentos (OCR)",
+          "Extracción de datos estructurados",
+          "Clasificación y validación de campos",
+          "Integración con tus sistemas"
+        ],
+        "ai": "Lee y extrae; las reglas validan y tú revisas los casos dudosos.",
+        "for": "Áreas administrativas, contables y de operaciones.",
+        "solutions": [
+          "ahorrar-tiempo"
+        ],
+        "featured": true
+      },
+      {
+        "slug": "commerce",
+        "name": "anvynt Commerce",
+        "status": "evaluation",
+        "tagline": "Una nueva forma de recibir pedidos.",
+        "problem": "Los pedidos llegan por varios canales y el catálogo nunca está al día.",
+        "capabilities": [
+          "Catálogo administrable: productos, categorías y fichas técnicas",
+          "Carrito de pedidos integrado con WhatsApp",
+          "Generación de cotizaciones en PDF",
+          "Gestión de vendedores y clientes",
+          "Precios diferenciados por tipo de cliente",
+          "Seguimiento de pedidos",
+          "Panel de indicadores comerciales",
+          "Control de acceso, auditoría y seguridad multiempresa"
+        ],
+        "ai": "Un asistente de IA responde consultas sobre tu catálogo usando solo información autorizada.",
+        "for": "Distribuidoras, mayoristas y empresas agrícolas.",
+        "solutions": [
+          "vender-mas",
+          "atender-mejor"
+        ],
+        "featured": true
+      },
+      {
+        "slug": "collect",
+        "name": "anvynt Collect",
+        "status": "evaluation",
+        "tagline": "Control del dinero pendiente de cobro.",
+        "problem": "Las cuentas por cobrar se siguen en hojas de cálculo y los vencimientos se notan tarde.",
+        "capabilities": [
+          "Control de vencimientos",
+          "Recordatorios programados",
+          "Reportes de morosidad",
+          "Priorización con reglas"
+        ],
+        "ai": "Resume la cartera y redacta recordatorios; la prioridad sigue tus reglas.",
+        "for": "Empresas con ventas al crédito.",
+        "solutions": [
+          "mejorar-cobranzas"
+        ],
+        "featured": false
+      },
+      {
+        "slug": "compliance",
+        "name": "anvynt Compliance",
+        "status": "evaluation",
+        "tagline": "Que ningún vencimiento te tome por sorpresa.",
+        "problem": "Contratos, certificaciones y obligaciones vencen sin que nadie lo note a tiempo.",
+        "capabilities": [
+          "Registro de contratos y certificaciones",
+          "Alertas de vencimiento",
+          "Extracción de fechas y obligaciones",
+          "Búsqueda en tus documentos"
+        ],
+        "ai": "Encuentra fechas y obligaciones en los documentos y las propone para tu confirmación.",
+        "for": "Empresas con contratos, licencias o certificaciones que renovar.",
+        "solutions": [
+          "modernizar-procesos"
+        ],
+        "featured": false
+      },
+      {
+        "slug": "agents",
+        "name": "anvynt Agents",
+        "status": "evaluation",
+        "tagline": "Tareas repetitivas que se resuelven solas, con control.",
+        "problem": "Atender consultas, clasificar solicitudes y mover información entre herramientas ocupa a tu equipo todo el día.",
+        "capabilities": [
+          "Atención comercial",
+          "Clasificación de solicitudes",
+          "Ejecución controlada de tareas",
+          "Aprobación humana en cada paso sensible"
+        ],
+        "ai": "Ejecuta tareas acotadas con permisos limitados; lo sensible siempre pasa por una persona.",
+        "for": "Equipos comerciales y administrativos.",
+        "solutions": [
+          "ahorrar-tiempo",
+          "atender-mejor"
+        ],
+        "featured": false
+      },
+      {
+        "slug": "control",
+        "name": "anvynt Control",
+        "status": "evaluation",
+        "tagline": "Tu negocio, visible desde cualquier lugar.",
+        "problem": "Para saber cómo va el negocio hay que pedir reportes o estar en la oficina.",
+        "capabilities": [
+          "Consolidación de información",
+          "Indicadores y alertas",
+          "Reportes automáticos",
+          "Consultas sobre tus datos"
+        ],
+        "ai": "Responde preguntas sobre tus datos autorizados y señala lo fuera de lo habitual.",
+        "for": "Dueños y gerentes que supervisan a distancia.",
+        "solutions": [
+          "controlar-mi-negocio"
+        ],
+        "featured": false
+      },
+      {
+        "slug": "analytics",
+        "name": "anvynt Analytics",
+        "status": "evaluation",
+        "tagline": "Decisiones sustentadas en información.",
+        "problem": "La información existe, pero está dispersa y nadie tiene tiempo de analizarla.",
+        "capabilities": [
+          "Dashboards e indicadores",
+          "Reportes ejecutivos",
+          "Análisis de tendencias",
+          "Resúmenes gerenciales"
+        ],
+        "ai": "Resume tendencias en lenguaje simple; las proyecciones solo cuando hay datos suficientes.",
+        "for": "Gerencias y áreas de planeamiento.",
+        "solutions": [
+          "controlar-mi-negocio",
+          "modernizar-procesos"
+        ],
+        "featured": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "govtech": {
+    "metaTitle": "anvynt GovTech: software, interoperability and AI for the public sector",
+    "metaDescription": "Modernization, interoperability, document management and analytics for municipalities and public entities in Peru, with supervised AI and security by design.",
+    "title": "Intelligent technology for modern public management.",
+    "intro": "anvynt complements the technology capabilities of public entities with specialized modules, integrations and automation, without replacing infrastructure that already works.",
+    "availabilityTitle": "Line in preparation",
+    "availabilityText": "anvynt GovTech is in preparation. For now, only requests for technical information are handled, with no commercial proposals.",
+    "ctaInfo": "Request technical information",
+    "ctaInfoMessage": "Hi, I'd like technical information about anvynt GovTech. Entity and topic of interest:",
+    "ctaSales": "Request a technical meeting",
+    "ctaSalesMessage": "Hi, I'd like to schedule a technical meeting about anvynt GovTech. Entity and need:",
+    "breadcrumbHome": "Home",
+    "breadcrumbLabel": "Breadcrumb",
+    "problems": {
+      "title": "The problems that keep coming up",
+      "items": [
+        {
+          "title": "Systems that no longer keep up",
+          "text": "Legacy applications that are hard to maintain, undocumented and that nobody dares to touch."
+        },
+        {
+          "title": "Information that doesn't connect",
+          "text": "Revenue, case processing, HR and budget in separate systems that force data to be reprocessed."
+        },
+        {
+          "title": "Deadlines to meet with few hands",
+          "text": "Management commitments that demand reliable, timely data, with small IT teams."
+        },
+        {
+          "title": "Government platforms to implement",
+          "text": "Document management, digital front desk, digital signature and interoperability that require implementation and integration."
+        }
+      ]
+    },
+    "families": {
+      "title": "Solution families",
+      "intro": "Each family is approached as modules that integrate with what already exists. The status shows what can be offered today and what is developed on demand.",
+      "statusLabels": {
+        "service": "Professional service",
+        "on-demand": "On-demand development",
+        "roadmap": "On the roadmap"
+      },
+      "items": [
+        {
+          "slug": "tributaria",
+          "title": "Tax and revenue management",
+          "status": "service",
+          "focus": "Revenue analytics and support for property tax collection targets, on top of the revenue system the entity already uses.",
+          "items": [
+            "Revenue analytics",
+            "Taxpayer registry cleanup and quality",
+            "Bulk issuance and notification",
+            "On-demand revenue and enforcement"
+          ]
+        },
+        {
+          "slug": "talento",
+          "title": "Human talent management",
+          "status": "on-demand",
+          "focus": "Personnel processes with traceability, integrated with public sector records.",
+          "items": [
+            "Human resources and personnel files",
+            "Payroll and administrative processes",
+            "Online recruitment"
+          ]
+        },
+        {
+          "slug": "documental",
+          "title": "Document management and citizen services",
+          "status": "service",
+          "focus": "Implementation and integration of document platforms, front desk and case file tracking.",
+          "items": [
+            "Document processing",
+            "Virtual front desk",
+            "Case file tracking",
+            "Business operating licenses"
+          ]
+        },
+        {
+          "slug": "institucional",
+          "title": "Municipal and institutional management",
+          "status": "roadmap",
+          "focus": "Microsystems for specific institutional processes, prioritized according to validated demand.",
+          "items": [
+            "Asset control",
+            "Institutional goal tracking",
+            "Public works management",
+            "Institutional analytics",
+            "Municipal inspection",
+            "Citizen guidance chatbot"
+          ]
+        },
+        {
+          "slug": "modernizacion",
+          "title": "Modernization and technology architecture",
+          "status": "service",
+          "focus": "Engineering to modernize, integrate and secure the systems the entity already has.",
+          "items": [
+            "Legacy system modernization",
+            "Integrations and interoperability",
+            "Application security",
+            "Architecture and technical audit"
+          ]
+        }
+      ]
+    },
+    "ai": {
+      "title": "Institutional artificial intelligence, under control",
+      "intro": "AI assists public servants; it does not make administrative decisions. It is applied only where it adds value and with human oversight.",
+      "levels": [
+        {
+          "title": "Assisted automation",
+          "text": "AI prepares: it classifies case files, extracts data from documents and drafts reports."
+        },
+        {
+          "title": "Recommendation",
+          "text": "AI suggests: it flags inconsistencies or priorities and a person decides."
+        },
+        {
+          "title": "Administrative decision",
+          "text": "Always human. Taxes, sanctions, awards and administrative acts are never delegated to AI."
+        }
+      ],
+      "uses": [
+        "Assistants based on authorized directives and procedures",
+        "Assisted classification and routing of case files",
+        "Data extraction from documents",
+        "Citizen guidance with handoff to staff"
+      ]
+    },
+    "interop": {
+      "title": "Modernization and interoperability",
+      "text": "New modules talk to what the entity already uses and to government platforms, after a technical evaluation of each integration.",
+      "nodes": {
+        "entity": "Entity systems",
+        "anvynt": "anvynt modules",
+        "state": "Government platforms"
+      },
+      "entityItems": [
+        "Revenue",
+        "Case processing",
+        "HR",
+        "Excel and files"
+      ],
+      "stateItems": [
+        "PIDE",
+        "Document management",
+        "Digital signature",
+        "Facilita Perú"
+      ],
+      "note": "Every integration is technically evaluated; compatibility with third-party systems is never assumed."
+    },
+    "governance": {
+      "title": "Security and governance by design",
+      "items": [
+        {
+          "title": "Personal data protection",
+          "text": "Processing in accordance with Law 29733 (Personal Data Protection Law) and its regulations, with anvynt as data processor and the entity as data controller."
+        },
+        {
+          "title": "Information security",
+          "text": "Controls aligned with the NTP-ISO/IEC 27001 standard that public entities apply, carried into development."
+        },
+        {
+          "title": "Responsible AI",
+          "text": "Human oversight, traceability and risk assessment in accordance with Law 31814 and its regulations."
+        },
+        {
+          "title": "Accessibility",
+          "text": "Interfaces designed to WCAG 2.2, the standard behind the Peruvian government's digital accessibility guidelines."
+        },
+        {
+          "title": "Separation by entity",
+          "text": "Each entity's information is isolated; no data is shared between institutions."
+        },
+        {
+          "title": "Operation logs",
+          "text": "Every relevant action is logged for auditing."
+        }
+      ]
+    },
+    "method": {
+      "title": "How it is implemented",
+      "steps": [
+        {
+          "title": "Assessment",
+          "text": "Understand processes, regulations and existing systems."
+        },
+        {
+          "title": "Prioritization",
+          "text": "Choose the module with the highest impact and lowest risk."
+        },
+        {
+          "title": "Design",
+          "text": "Verifiable specifications and integration architecture."
+        },
+        {
+          "title": "Pilot",
+          "text": "Limited implementation with real users."
+        },
+        {
+          "title": "Rollout",
+          "text": "Gradual release to production and training."
+        },
+        {
+          "title": "Handover",
+          "text": "Documentation and knowledge transfer to the entity's team."
+        }
+      ]
+    },
+    "experience": {
+      "title": "Experience, not promises",
+      "text": "anvynt's founder has developed systems for public entities in human resources, data management and recruitment. That track record is professional and personal: they are not anvynt contracts.",
+      "link": "See the track record"
+    }
+  }
+}

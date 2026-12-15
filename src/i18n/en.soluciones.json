@@ -1,0 +1,168 @@
+{
+  "soluciones": {
+    "metaTitle": "Business solutions: sales, collections, automation, control | anvynt",
+    "metaDescription": "Custom software and AI-powered automation to sell more, collect better, save time and control your business, integrated with the tools you already use.",
+    "title": "What do you need to improve in your business?",
+    "intro": "anvynt identifies which processes could work better and designs solutions that integrate with the tools your business already uses: Excel, WhatsApp, your accounting system or your ERP.",
+    "selectorLabel": "Choose what you want to improve",
+    "problemLabel": "The problem",
+    "solutionLabel": "What anvynt does",
+    "aiLabel": "Where AI helps",
+    "humanLabel": "What stays in your hands",
+    "benefitsLabel": "What you should notice",
+    "benefitsNote": "These are expected benefits that are validated case by case, not guaranteed results.",
+    "productsLabel": "Related products",
+    "detailLink": "See the full solution",
+    "ctaTitle": "Tell me about your case",
+    "ctaText": "Describe what you want to improve in a couple of lines. I'll reply on WhatsApp and we'll see whether it makes sense to start.",
+    "diagnosticoLink": "Not sure where to start? Take the assessment",
+    "breadcrumbHome": "Home",
+    "breadcrumbLabel": "Breadcrumb",
+    "items": [
+      {
+        "slug": "vender-mas",
+        "title": "I want to sell more",
+        "summary": "Quotes, sales follow-up and order management.",
+        "problem": "Quotes are put together by hand, orders arrive through several channels and nobody knows for sure which customers are waiting for a reply.",
+        "solution": "An organized sales flow: an up-to-date catalog, quotes generated in minutes, orders in one place and reminders so no opportunity slips through.",
+        "capabilities": [
+          "Quote automation using your approved prices",
+          "Business catalog with orders via WhatsApp",
+          "Customer and opportunity tracking",
+          "Order and sales status management"
+        ],
+        "ai": "It interprets written requests or customer documents and proposes a quote, and it answers questions about your products using your own information.",
+        "human": "Prices come from your approved price list, never from the AI, and you approve every quote before it is sent.",
+        "benefits": [
+          "Less time per quote",
+          "Fewer forgotten opportunities",
+          "Orders visible in one place"
+        ],
+        "products": ["quote", "commerce"],
+        "metaTitle": "Quote and sales automation for businesses | anvynt",
+        "metaDescription": "Quotes in minutes, a catalog with WhatsApp orders and customer tracking, with AI that assists and you approving.",
+        "whatsappMessage": "Hi, I'd like to improve my sales and quotes. My case:"
+      },
+      {
+        "slug": "mejorar-cobranzas",
+        "title": "I want to improve my collections",
+        "summary": "Due date control and payment follow-up.",
+        "problem": "Receivables live in spreadsheets, due dates are noticed too late and follow-up depends on someone's memory.",
+        "solution": "A clear view of what you are owed, with due date alerts, scheduled reminders and overdue reports ready for decision-making.",
+        "capabilities": [
+          "Accounts receivable tracking",
+          "Due date alerts",
+          "Scheduled reminders",
+          "Overdue account reports"
+        ],
+        "ai": "It summarizes the state of your receivables in plain language and drafts reminders tailored to each customer.",
+        "human": "Collection priority follows rules you define, and amounts and dates come from your records, not from the AI.",
+        "benefits": [
+          "Due dates caught in time",
+          "Organized, traceable follow-up",
+          "Visibility of outstanding money"
+        ],
+        "products": ["collect"],
+        "metaTitle": "Collections and accounts receivable software | anvynt",
+        "metaDescription": "Control due dates, schedule reminders and get overdue account reports, integrated with your current records.",
+        "whatsappMessage": "Hi, I'd like to organize my collections. My case:"
+      },
+      {
+        "slug": "ahorrar-tiempo",
+        "title": "I want to save time",
+        "summary": "Automation of repetitive tasks and processes.",
+        "problem": "Your team copies data between files, reviews documents one by one and builds the same reports every week.",
+        "solution": "Automations that handle the repetitive work: reading documents, moving data between systems and generating reports without manual intervention.",
+        "capabilities": [
+          "Administrative task automation",
+          "Intelligent document processing",
+          "Data extraction from invoices, delivery notes or forms",
+          "Assisted report generation"
+        ],
+        "ai": "It reads documents and extracts the data you need, and it classifies requests so they reach the right person.",
+        "human": "Extracted data is validated with rules, and you review unclear cases before they enter your systems.",
+        "benefits": [
+          "Fewer hours on repetitive tasks",
+          "Fewer data entry errors",
+          "More time for work that actually requires judgment"
+        ],
+        "products": ["docs", "agents"],
+        "metaTitle": "AI-powered process and document automation | anvynt",
+        "metaDescription": "Automate administrative tasks, process documents and generate reports, with human validation for critical cases.",
+        "whatsappMessage": "Hi, I'd like to automate repetitive tasks. My case:"
+      },
+      {
+        "slug": "controlar-mi-negocio",
+        "title": "I want to control my business from anywhere",
+        "summary": "Centralized information and business indicators.",
+        "problem": "To know how the business is doing, you have to ask for reports, gather files or be physically at the office.",
+        "solution": "Dashboards with your key indicators, alerts when something is out of the ordinary and reports that arrive on their own.",
+        "capabilities": [
+          "Business dashboards",
+          "Operational alerts",
+          "Automated reports",
+          "Indicator tracking"
+        ],
+        "ai": "It answers questions about your authorized data in natural language and flags unusual values for you to review.",
+        "human": "The figures come from your systems; the AI explains and flags, but the decisions are yours.",
+        "benefits": [
+          "Visibility of the business without asking for reports",
+          "Problems detected earlier",
+          "Decisions based on current information"
+        ],
+        "products": ["control", "analytics"],
+        "metaTitle": "Dashboards and remote business control | anvynt",
+        "metaDescription": "Indicators, alerts and automated reports to oversee your business from anywhere.",
+        "whatsappMessage": "Hi, I'd like to keep control of my business remotely. My case:"
+      },
+      {
+        "slug": "atender-mejor",
+        "title": "I want to serve my customers better",
+        "summary": "Intelligent assistants and automated customer service.",
+        "problem": "Inquiries pile up, replies take too long and nobody answers outside business hours.",
+        "solution": "Customer service that answers frequent questions instantly, records every prospect and hands off to a person when needed.",
+        "capabilities": [
+          "Sales assistant based on your information",
+          "Inquiry and prospect management",
+          "Integration with your sales channels",
+          "Handoff to human staff"
+        ],
+        "ai": "It answers based on your catalog, your policies and your documents, even outside business hours.",
+        "human": "Special prices, complaints and sensitive decisions always go to a person on your team.",
+        "benefits": [
+          "Faster replies",
+          "Prospects recorded, not lost",
+          "Your team handles what requires judgment"
+        ],
+        "products": ["agents", "commerce"],
+        "metaTitle": "Customer service with AI assistants | anvynt",
+        "metaDescription": "Assistants that answer with your information, record prospects and hand off to your team when needed.",
+        "whatsappMessage": "Hi, I'd like to improve how I serve my customers. My case:"
+      },
+      {
+        "slug": "modernizar-procesos",
+        "title": "I want to modernize my processes",
+        "summary": "Integrations and specialized microsystems.",
+        "problem": "You have a system that no longer keeps up, processes that depend on Excel or tools that don't talk to each other.",
+        "solution": "Microsystems that solve a specific process, integrations with your ERP or current system and step-by-step modernization, without shutting down what works.",
+        "capabilities": [
+          "Microsystems for specific processes",
+          "Integrations with ERPs and existing systems",
+          "Automation of Excel and manual processes",
+          "Step-by-step application modernization"
+        ],
+        "ai": "It speeds up the analysis of existing systems and the building of new components, always with engineering review.",
+        "human": "The architecture, security and every change in production go through technical review and your approval.",
+        "benefits": [
+          "Processes that don't depend on scattered files",
+          "Systems that communicate with each other",
+          "A foundation ready to grow"
+        ],
+        "products": ["compliance", "analytics"],
+        "metaTitle": "System modernization and business integrations | anvynt",
+        "metaDescription": "Microsystems, integrations with your ERP and step-by-step modernization, without replacing what already works.",
+        "whatsappMessage": "Hi, I'd like to modernize a process or system. My case:"
+      }
+    ]
+  }
+}

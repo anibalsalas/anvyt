@@ -1,0 +1,45 @@
+{
+  "privacidad": {
+    "metaTitle": "Política de privacidad | anvynt",
+    "metaDescription": "Cómo trata anvynt los datos personales de quienes lo contactan, conforme a la Ley 29733 y su reglamento.",
+    "title": "Política de privacidad",
+    "updated": "Última actualización: 15 de diciembre de 2026",
+    "sections": [
+      {
+        "title": "Quién es responsable",
+        "body": ["anvynt es una iniciativa tecnológica peruana en proceso de formalización. Mientras se completa, el responsable del tratamiento de los datos personales es su fundador, Anival, a quien puedes contactar por WhatsApp desde este sitio."]
+      },
+      {
+        "title": "Qué datos se tratan",
+        "body": [
+          "Este sitio no tiene formularios ni cuentas de usuario y no guarda datos personales en sus servidores.",
+          "Cuando escribes por WhatsApp, se tratan los datos que tú decides compartir: tu nombre, tu número de teléfono y el contenido de tus mensajes.",
+          "El diagnóstico se procesa en tu navegador; sus respuestas solo salen de tu dispositivo si decides enviarlas por WhatsApp."
+        ]
+      },
+      {
+        "title": "Para qué se usan",
+        "body": ["Solo para responder tu consulta, preparar una propuesta si la pides y hacer el seguimiento de esa conversación. No se usan para publicidad ni se venden a terceros."]
+      },
+      {
+        "title": "WhatsApp y otros servicios",
+        "body": [
+          "WhatsApp es un servicio de Meta, que trata los datos según su propia política de privacidad y puede hacerlo fuera del Perú.",
+          "Si este sitio activa analítica de visitas, se usará para contar visitas y clics de forma agregada; esta política se actualizará indicando el proveedor."
+        ]
+      },
+      {
+        "title": "Cuánto tiempo se conservan",
+        "body": ["Las conversaciones se conservan mientras sean necesarias para atender tu consulta o la relación que se derive de ella. Puedes pedir su eliminación en cualquier momento."]
+      },
+      {
+        "title": "Tus derechos",
+        "body": ["Puedes ejercer tus derechos de acceso, rectificación, cancelación y oposición escribiendo por WhatsApp. Si consideras que no fueron atendidos, puedes acudir a la Autoridad Nacional de Protección de Datos Personales."]
+      },
+      {
+        "title": "Marco legal",
+        "body": ["Ley N.° 29733, Ley de Protección de Datos Personales, y su reglamento aprobado por Decreto Supremo N.° 016-2024-JUS."]
+      }
+    ]
+  }
+}
